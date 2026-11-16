@@ -1,0 +1,146 @@
+[
+ {
+  "nhom": "Tốc độ",
+  "meo": "Khu đông dân cư, xe con/mô tô: đường đôi hoặc ≥2 làn một chiều → 60 km/h; đường hai chiều hoặc 1 làn → 50 km/h.",
+  "cau": [
+   145,
+   146
+  ]
+ },
+ {
+  "nhom": "Tốc độ",
+  "meo": "Xe gắn máy, xe máy chuyên dùng: tốc độ khai thác tối đa 40 km/h (trừ cao tốc).",
+  "cau": [
+   144
+  ]
+ },
+ {
+  "nhom": "Tốc độ",
+  "meo": "Không có chuyện \"chỉ vượt tốc độ khi đường vắng / ban đêm\": luôn không vượt tốc độ tối đa.",
+  "cau": [
+   41
+  ]
+ },
+ {
+  "nhom": "Tốc độ",
+  "meo": "Gặp biển báo nguy hiểm: giảm tốc độ thấp hơn tốc độ tối đa, đi chậm, quan sát.",
+  "cau": [
+   163,
+   424,
+   454
+  ]
+ },
+ {
+  "nhom": "Khoảng cách",
+  "meo": "Giữ khoảng cách với xe trước (đường khô, không có biển cự ly): 60 km/h → 35 m; trên 60–80 → 55 m; trên 80–100 → 70 m; trên 100–120 → 100 m.",
+  "cau": [
+   161,
+   160,
+   158,
+   159
+  ]
+ },
+ {
+  "nhom": "Khoảng cách",
+  "meo": "Dưới 60 km/h: giữ khoảng cách phù hợp VÀ tuỳ mật độ giao thông = \"Cả hai ý trên\".",
+  "cau": [
+   162
+  ]
+ },
+ {
+  "nhom": "Khoảng cách",
+  "meo": "Đỗ xe: bánh xe cách lề không quá 0,25 m; phố hẹp cách xe đỗ ngược chiều tối thiểu 20 m.",
+  "cau": [
+   60,
+   61
+  ]
+ },
+ {
+  "nhom": "Giờ giấc",
+  "meo": "Còi: dùng được 05–22 giờ ở khu đông dân cư; 22–05 giờ khi vượt chỉ báo bằng đèn. Lái xe kinh doanh vận tải: liên tục ≤4 giờ, ≤10 giờ/ngày.",
+  "cau": [
+   49,
+   80,
+   171,
+   172
+  ]
+ },
+ {
+  "nhom": "Sa hình",
+  "meo": "Có xe ưu tiên đang làm nhiệm vụ (công an, quân sự, cứu thương, chữa cháy) → xe đó đi trước.",
+  "cau": [
+   488,
+   489,
+   495,
+   498,
+   501,
+   536,
+   540
+  ]
+ },
+ {
+  "nhom": "Sa hình",
+  "meo": "Vòng xuyến → nhường xe bên TRÁI; ngã tư thường → nhường xe bên PHẢI; đường nhánh → nhường đường chính từ mọi hướng.",
+  "cau": [
+   92,
+   93,
+   91
+  ]
+ },
+ {
+  "nhom": "Sa hình",
+  "meo": "Xe cứu thương đang phát tín hiệu ưu tiên → KHÔNG được vượt; xe CSGT không phát tín hiệu → được vượt khi an toàn.",
+  "cau": [
+   98,
+   97
+  ]
+ },
+ {
+  "nhom": "Biển báo",
+  "meo": "Biển phụ đặt dưới biển cấm: chỉ chiều dài đoạn cấm / loại xe ghi ở biển phụ.",
+  "cau": [
+   347,
+   351
+  ]
+ },
+ {
+  "nhom": "Biển báo",
+  "meo": "Cặp biển dễ nhầm: \"Giao nhau với đường ưu tiên\" và \"Giao nhau với đường không ưu tiên\" — đáp án phụ thuộc hình, xem lại ảnh các câu này.",
+  "cau": [
+   382,
+   383,
+   386,
+   388
+  ]
+ },
+ {
+  "nhom": "Điểm liệt",
+  "meo": "Rượu bia, ma túy, nồng độ cồn: luôn bị cấm; hình phạt = \"Cả hai ý trên\" (phạt tiền + tước GPLX).",
+  "cau": [
+   23,
+   24,
+   25,
+   26
+  ]
+ },
+ {
+  "nhom": "Điểm liệt",
+  "meo": "Điện thoại khi lái: bị cấm dùng tay cầm; cần nhắn/gọi thì giảm tốc độ, dừng xe ở nơi cho phép rồi mới dùng.",
+  "cau": [
+   52,
+   254
+  ]
+ },
+ {
+  "nhom": "Xe máy",
+  "meo": "Xe máy: buông hai tay, kéo đẩy xe khác, dàn hàng ngang, chở người kéo xe đạp đều KHÔNG được.",
+  "cau": [
+   63,
+   67,
+   73,
+   74,
+   72,
+   65
+  ]
+ }
+]
