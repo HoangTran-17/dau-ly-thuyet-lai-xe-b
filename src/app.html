@@ -2,6 +2,8 @@
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b63c5"><title>Học lái xe B</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
 <style>
 :root{--bg:#f4f6f9;--card:#fff;--fg:#14181d;--muted:#5b6672;--line:#dde3ea;--brand:#0b63c5;--bf:#fff;--ok:#1a7f45;--okb:#e6f5ec;--bad:#c42b1c;--badb:#fdeceb;--warn:#8a5a00;--warnb:#fff4dc}
 @media(prefers-color-scheme:dark){:root{--bg:#11151a;--card:#1a2027;--fg:#e8edf2;--muted:#9aa7b4;--line:#2a333d;--brand:#4a9ae8;--bf:#06243f;--ok:#6ee7a5;--okb:#12331f;--bad:#ff8a7a;--badb:#3a1a16;--warn:#f0c674;--warnb:#3a2e12}}
@@ -173,4 +175,7 @@ function dataScreen(){
   document.getElementById('fl').onchange=e=>{const f=e.target.files[0];if(f){const r=new FileReader();r.onload=()=>imp(r.result);r.readAsText(f)}};
 }
 home();
+if(window.isSecureContext&&/^https?:$/.test(location.protocol)&&'serviceWorker' in navigator){
+  navigator.serviceWorker.register('./sw.js').catch(error=>console.warn('Service worker:',error));
+}
 </script></body></html>

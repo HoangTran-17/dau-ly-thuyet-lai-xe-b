@@ -42,6 +42,7 @@ App này không thay thế app có giải thích chi tiết từng câu. Cách d
 ## Cách mở
 
 - **Trên điện thoại hoặc máy tính:** mở link ở đầu trang bằng Chrome hoặc Edge.
+- **Dùng offline trên điện thoại:** mở app qua HTTPS khi có mạng để trình duyệt lưu câu hỏi và ảnh. Có thể thêm app vào màn hình chính từ menu trình duyệt rồi mở lại khi mất mạng.
 - **Không có mạng:** tải file `index.html`, mở bằng Chrome hoặc Edge. File chứa sẵn câu hỏi và ảnh.
 - Lần đầu mở, app đặt mốc học xong = hôm nay + 60 ngày, ngày thi = hôm nay + 74 ngày. Sửa 2 ngày này ngay trên trang chính.
 - Tiến độ lưu trong trình duyệt. Đổi máy: trang chính → "Xuất / nhập tiến độ".
