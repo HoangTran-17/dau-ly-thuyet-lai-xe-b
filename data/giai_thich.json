@@ -1,0 +1,1130 @@
+{
+ "1": {
+  "vi": "Xe đi lại trên “phần đường xe chạy”. Nhớ: tên đáp án trùng đúng ý hỏi là phần dành cho xe chạy.",
+  "sai": "Lề đường không dành cho xe đi lại bình thường, nên không chọn “mặt đường và lề đường”."
+ },
+ "2": {
+  "vi": "Làn đường là một dải chia dọc và phải đủ rộng cho xe chạy an toàn. Cụm “đủ chiều rộng” là dấu hiệu để nhớ.",
+  "sai": "Ý đầu gần y hệt nhưng thiếu yêu cầu đủ chiều rộng an toàn."
+ },
+ "3": {
+  "vi": "Khổ giới hạn là khoảng trống giới hạn cả chiều rộng lẫn chiều cao để xe và hàng đi lọt an toàn.",
+  "sai": "Hai ý kia mỗi ý chỉ nói rộng hoặc cao, thiếu một chiều."
+ },
+ "4": {
+  "vi": "Dải phân cách dùng để tách hai chiều xe, hoặc tách các loại xe đi cùng chiều.",
+  "sai": "Ý chỉ nói đường cao tốc là quá hẹp, dải phân cách có ở nhiều loại đường."
+ },
+ "5": {
+  "vi": "Vạch kẻ đường vẽ trên mặt đường để chia làn, chỉ vị trí, hướng đi và chỗ dừng.",
+  "sai": "Đừng chọn “cả ba”: vạch kẻ đường được định nghĩa bằng phân làn, hướng đi, dừng lại."
+ },
+ "6": {
+  "vi": "Người điều khiển phương tiện gồm người lái xe cơ giới, xe thô sơ và xe máy chuyên dùng.",
+  "sai": "Người hướng dẫn giao thông là người điều khiển giao thông, không phải điều khiển phương tiện."
+ },
+ "7": {
+  "vi": "Trong luật, “người lái xe” chỉ người điều khiển xe cơ giới. Nhớ: lái xe gắn với xe có động cơ.",
+  "sai": "Người đi xe thô sơ hay xe chuyên dùng được gọi là người điều khiển, không gọi là người lái xe."
+ },
+ "8": {
+  "vi": "Nhóm xe cơ giới gồm ô tô, rơ moóc kéo theo, xe bốn bánh gắn động cơ, mô tô, gắn máy. Không có xe đạp.",
+  "sai": "Nhóm kia lẫn xe đạp, xe đạp điện là xe thô sơ."
+ },
+ "9": {
+  "vi": "Xe thô sơ chạy bằng sức người, vật kéo hoặc trợ lực nhẹ: xe đạp, đạp điện, xích lô, xe lăn, xe vật nuôi kéo.",
+  "sai": "Có xe gắn máy trong nhóm là sai, vì đó là xe cơ giới."
+ },
+ "10": {
+  "vi": "Phương tiện đường bộ gồm xe cơ giới, xe thô sơ và xe máy chuyên dùng, nên phải gộp cả hai ý.",
+  "sai": ""
+ },
+ "11": {
+  "vi": "Người tham gia giao thông gồm người lái, người được chở, người dắt vật nuôi và người đi bộ.",
+  "sai": "Người đi bộ cũng là người tham gia giao thông, đừng bỏ ý này."
+ },
+ "12": {
+  "vi": "Người điều khiển phương tiện gồm cả người lái xe cơ giới, xe thô sơ lẫn xe máy chuyên dùng.",
+  "sai": ""
+ },
+ "13": {
+  "vi": "Điều khiển giao thông là công việc của Cảnh sát giao thông và người được giao hướng dẫn giao thông.",
+  "sai": "Đừng nhầm với người điều khiển phương tiện, tức người lái xe."
+ },
+ "14": {
+  "vi": "Dừng xe là đứng yên tạm thời, đủ lâu để làm việc cần thiết. Nhớ: dừng là tạm thời, đỗ là không giới hạn.",
+  "sai": "Hai ý ghi “không giới hạn thời gian” là tả đỗ xe."
+ },
+ "15": {
+  "vi": "Đỗ xe là đứng yên không giới hạn thời gian, rời xe phải kéo phanh đỗ hoặc làm biện pháp an toàn.",
+  "sai": "Ý “có giới hạn thời gian” là tả dừng xe."
+ },
+ "16": {
+  "vi": "Cao tốc chỉ dành cho một số xe, có dải phân cách, không giao cùng mức, chỉ ra vào ở điểm nhất định.",
+  "sai": "Đường nối Hà Nội với các tỉnh là định nghĩa quốc lộ, không phải cao tốc."
+ },
+ "17": {
+  "vi": "Thiết bị cho trẻ em giữ bé ngồi hoặc nằm, hạn chế cơ thể xê dịch khi va chạm hay phanh gấp.",
+  "sai": "Trẻ đứng trên xe thì không giữ an toàn được, nên ý có chữ “đứng” là sai."
+ },
+ "18": {
+  "vi": "Đáp án đúng là danh sách đầy đủ nhất: có cả đường gom, đường bên và đường nội bộ.",
+  "sai": "Hai ý kia mỗi ý thiếu một loại: đường bên hoặc đường nội bộ."
+ },
+ "19": {
+  "vi": "Đinh, vật sắc nhọn hay chất trơn trên mặt đường làm xe nổ lốp, trượt ngã, nên bị cấm.",
+  "sai": "Đi xe đạp trên quốc lộ không bị nghiêm cấm, nên đừng chọn “cả hai ý”."
+ },
+ "20": {
+  "vi": "Xe không có chứng nhận kiểm định hay đã hết niên hạn đều không còn bảo đảm an toàn và môi trường, nên cả hai đều bị cấm đưa ra đường.",
+  "sai": "Chọn riêng một ý là bỏ sót, vì thiếu kiểm định và quá niên hạn đều là lỗi bị cấm."
+ },
+ "21": {
+  "vi": "Đua xe rất nguy hiểm, chỉ được tổ chức khi cơ quan có thẩm quyền cấp phép và quản lý.",
+  "sai": "Đường vắng hay được người dân ủng hộ không thay được giấy phép."
+ },
+ "22": {
+  "vi": "Đua xe trái phép có nhiều mức độ: nhẹ thì xử phạt hành chính, nặng hoặc gây hậu quả thì có thể bị xử lý hình sự.",
+  "sai": "Đây là vi phạm nghiêm trọng, không thể chỉ nhắc nhở."
+ },
+ "23": {
+  "vi": "Lái ô tô khi có ma túy trong người là lỗi rất nặng, nên vừa bị phạt tiền vừa bị tước giấy phép lái xe.",
+  "sai": "Chỉ chọn phạt tiền hoặc chỉ tước giấy phép là thiếu một nửa hình phạt."
+ },
+ "24": {
+  "vi": "Cồn làm phản xạ chậm và phán đoán sai. Trong máu hoặc hơi thở cứ có nồng độ cồn là bị cấm, không có mức nào được miễn.",
+  "sai": "Đừng bị ý “cồn ở mức nhẹ thì được lái” đánh lừa: nhẹ vẫn là vi phạm."
+ },
+ "25": {
+  "vi": "Lái ô tô mà có nồng độ cồn thì bị phạt tiền, đồng thời có thể bị tước giấy phép lái xe. Câu này ghép cả hai hình thức.",
+  "sai": "Chữ “có thể” trước việc tước giấy phép không làm ý đó sai."
+ },
+ "26": {
+  "vi": "Lệnh cấm rượu bia nhắm vào người đang điều khiển xe, kể cả mô tô, xe đạp, xe gắn máy, vì họ quyết định sự an toàn của chuyến đi.",
+  "sai": "Người được chở không điều khiển xe nên không thuộc đối tượng bị cấm ở câu này."
+ },
+ "27": {
+  "vi": "Giao xe cho người chưa đủ tuổi, không có giấy phép hoặc đã bị trừ hết 12 điểm đều là giao cho người không đủ điều kiện lái.",
+  "sai": "Người có giấy phép nhưng hết điểm cũng không được lái, nên đừng bỏ ý này."
+ },
+ "28": {
+  "vi": "Lạng lách, rú ga gây nguy hiểm trực tiếp; chống đối người thi hành công vụ cản trở việc giữ trật tự. Cả hai đều bị nghiêm cấm.",
+  "sai": "Chọn một ý là thiếu, vì ý còn lại cũng là hành vi bị cấm rõ ràng."
+ },
+ "29": {
+  "vi": "Sửa xe trái phép, chỉnh đồng hồ quãng đường, đục lại số khung số máy đều là gian lận và làm mất an toàn.",
+  "sai": "Cải tạo phục vụ quốc phòng, an ninh không phải hành vi bị cấm ở câu này."
+ },
+ "30": {
+  "vi": "Âm thanh, ánh sáng gây mất trật tự làm người khác giật mình, chói mắt; cản đường hay ném đồ vào xe gây tai nạn. Cả hai đều bị cấm.",
+  "sai": ""
+ },
+ "31": {
+  "vi": "Biển số dùng để nhận diện xe, làm hoặc mua bán trái phép giúp che giấu vi phạm, nên bị cấm.",
+  "sai": "Không có ngoại lệ theo từng trường hợp."
+ },
+ "32": {
+  "vi": "Lạng lách, đánh võng, rú ga liên tục làm mất kiểm soát xe và đe dọa người xung quanh, nên bị cấm.",
+  "sai": "Đổi tốc độ nhiều lần hay đi sau 23 giờ tự nó không phải hành vi bị cấm."
+ },
+ "33": {
+  "vi": "Nhớ đủ năm nhóm: cấm, nguy hiểm, hiệu lệnh, chỉ dẫn và biển phụ.",
+  "sai": "Hai ý kia bỏ sót nhóm chỉ dẫn hoặc biển phụ."
+ },
+ "34": {
+  "vi": "Người đi bộ và xe lăn yếu thế hơn xe, nên phải quan sát, giảm tốc, cần thì dừng hẳn để họ qua an toàn.",
+  "sai": "Ý “giảm tốc độ và nhường đường” nghe cũng đúng nhưng thiếu quan sát và dừng lại."
+ },
+ "35": {
+  "vi": "Đường hẹp, cua, dốc, cầu cống, hầm và thời tiết xấu đều làm khó nhìn hoặc khó giữ xe, nên trường hợp nào cũng phải giảm tốc hoặc dừng.",
+  "sai": ""
+ },
+ "38": {
+  "vi": "Người điều khiển giao thông đang xử lý tình huống thực tế, nên hiệu lệnh của họ đứng cao nhất.",
+  "sai": "Đèn và biển là tín hiệu cố định, phải nhường cho người đang chỉ huy tại chỗ."
+ },
+ "39": {
+  "vi": "Biển tạm thời đặt ra vì tình hình đang khác bình thường, nên phải theo biển tạm thời.",
+  "sai": "Người lái không được tự chọn biển."
+ },
+ "40": {
+  "vi": "Đèn vàng là dừng trước vạch; đã ở trên hoặc qua vạch thì đi tiếp. Vàng nhấp nháy được đi chậm và nhường.",
+  "sai": "Tăng tốc vượt đèn vàng dễ va chạm với dòng xe được xanh."
+ },
+ "41": {
+  "vi": "Tốc độ tối đa là giới hạn cứng, lúc nào cũng không được vượt.",
+  "sai": "Đường vắng hay ban đêm không nới giới hạn."
+ },
+ "42": {
+  "vi": "Trẻ nhỏ không được ngồi cùng hàng với người lái, trừ xe một hàng ghế, và phải dùng thiết bị an toàn.",
+  "sai": "Ý cho trẻ ngồi cạnh người lái là ngược hẳn quy định."
+ },
+ "43": {
+  "vi": "Xe đi chậm nép bên phải để làn trái cho xe nhanh vượt.",
+  "sai": "Bật đèn cảnh báo không cho phép đi bên nào tùy ý."
+ },
+ "44": {
+  "vi": "Trên đường một chiều chia làn, xe cơ giới đi làn bên trái, làn phải trong cùng dành cho xe thô sơ.",
+  "sai": "Làn phải trong cùng là chỗ của xe thô sơ."
+ },
+ "45": {
+  "vi": "Xe sau xin vượt và đủ an toàn thì giảm tốc, bật xi nhan phải, nép phải để họ vượt bên trái.",
+  "sai": "Xe trước đang vượt hay có xe ngược chiều không buộc mình nép phải kiểu này."
+ },
+ "46": {
+  "vi": "“Vượt xe” dùng khi mỗi chiều chỉ có một làn cho xe cơ giới, xe sau phải lấn sang trái để lên trước.",
+  "sai": "Có từ hai làn cùng chiều thì đi lên trước là theo quy tắc sử dụng làn."
+ },
+ "47": {
+  "vi": "Cầu hẹp một làn không đủ chỗ cho hai xe đi song song, còn đường cong khuất tầm nhìn thì không thấy xe ngược chiều, nên cấm vượt.",
+  "sai": "Đường vắng hay có việc gấp không làm cầu rộng ra, tầm nhìn rõ hơn."
+ },
+ "48": {
+  "vi": "Xin vượt bằng nháy đèn chiếu xa gần hoặc còi giúp xe trước nhận ra rõ ràng mà không gây hoảng.",
+  "sai": "Bấm còi liên tục hay rú ga chỉ gây ồn, làm người phía trước giật mình."
+ },
+ "49": {
+  "vi": "Còi được dùng ban ngày và buổi tối, từ 05 giờ đến 22 giờ; đêm khuya phải giữ yên tĩnh.",
+  "sai": "Khung 22 giờ đến 05 giờ là lúc cấm còi."
+ },
+ "50": {
+  "vi": "Còi dùng để báo nguy hiểm hoặc báo sắp vượt, không dùng để giục giã.",
+  "sai": "Ý về đêm trong khu dân cư ngược quy định, vì đó là giờ không dùng còi."
+ },
+ "51": {
+  "vi": "Khu dân cư đã có đèn đường, chỉ dùng đèn chiếu gần để không làm chói người khác.",
+  "sai": "Bật đèn pha khi đường vắng vẫn gây chói người đi bộ, người trong ngõ."
+ },
+ "52": {
+  "vi": "Một tay cầm điện thoại thì chỉ còn một tay lái và mắt rời khỏi đường, nên bị cấm.",
+  "sai": "Ý chở người trên thùng xe cho nhiệm vụ khẩn cấp là trường hợp được phép, không phải hành vi cấm."
+ },
+ "53": {
+  "vi": "Cầu hẹp một làn, chỗ giao nhau, giao với đường sắt đều không đủ chỗ hoặc dễ có xe cắt ngang; gặp xe ưu tiên thì phải nhường.",
+  "sai": "Cầu từ hai làn trở lên và vạch nét đứt là nơi có thể vượt khi an toàn."
+ },
+ "54": {
+  "vi": "Hai ý liệt kê hai nhóm chỗ cấm quay đầu khác nhau và đều đúng, nên chọn gộp cả hai.",
+  "sai": ""
+ },
+ "55": {
+  "vi": "Quay đầu chiếm ngang đường và mất thời gian, nên cấm ở chỗ có người đi bộ, cầu, cao tốc, giao đường sắt, đường hẹp, đường dốc.",
+  "sai": "Cấm ngay trên phần đường người đi bộ, không phải mọi chỗ trước sau nó hay cả quốc lộ."
+ },
+ "56": {
+  "vi": "Chuyển hướng cần đủ: quan sát khoảng cách, giảm tốc báo hiệu, chuyển dần sang làn sát hướng rẽ.",
+  "sai": ""
+ },
+ "57": {
+  "vi": "Xi nhan là để báo trước, nên phải bật trước khi chuyển làn.",
+  "sai": "Bật đúng lúc bắt đầu chuyển thì xe sau không kịp phản ứng."
+ },
+ "58": {
+  "vi": "Lùi xe thì tầm nhìn kém, nên cấm ở chỗ đông luồng xe, có người đi bộ, khuất tầm nhìn, trong hầm và trên cao tốc. Cả ba nhóm đều đúng.",
+  "sai": ""
+ },
+ "59": {
+  "vi": "Đỗ trên cống, hầm kỹ thuật, chỗ lấy nước chữa cháy hay gần đường sắt đều cản việc khẩn cấp hoặc gây nguy hiểm.",
+  "sai": ""
+ },
+ "60": {
+  "vi": "Đỗ sát lề phải, bánh gần nhất cách lề không quá 0,25 mét. Đây là con số học thuộc.",
+  "sai": "Đừng chọn các số lớn hơn, xe sẽ lấn ra lòng đường."
+ },
+ "61": {
+  "vi": "Phố hẹp phải chừa cho xe khác lọt qua giữa hai xe đỗ ngược chiều: tối thiểu 20 mét.",
+  "sai": ""
+ },
+ "62": {
+  "vi": "Đỗ song song xe khác, khúc cong, gần đầu dốc khuất tầm nhìn, bên trái đường một chiều đều chặn hoặc gây bất ngờ.",
+  "sai": "Lề rộng, khu đất ngoài phần đường xe chạy lại là chỗ đỗ được."
+ },
+ "63": {
+  "vi": "Xe máy nhẹ, chỉ có hai hoặc ba bánh, kéo đẩy xe khác rất dễ mất thăng bằng, nên cấm trong mọi trường hợp.",
+  "sai": "Đừng chọn theo khối lượng xe được kéo: không có ngoại lệ nào."
+ },
+ "64": {
+  "vi": "Buông hai tay, đứng hay nằm trên xe, quệt chân chống đều làm mất điều khiển hoặc gây ngã, nên không được phép.",
+  "sai": "Chở hai người khi cấp cứu, áp giải, chở trẻ em, người già yếu là ngoại lệ được phép."
+ },
+ "65": {
+  "vi": "Buông hai tay, kéo đẩy xe hay vật khác, quệt chân chống xuống đường đều dễ gây ngã và nguy hiểm cho người khác.",
+  "sai": "Để chân chạm đất khi khởi hành, đội mũ, chở người là việc bình thường."
+ },
+ "66": {
+  "vi": "Người ngồi sau mang vác cồng kềnh hoặc bám, kéo, đẩy xe khác sẽ làm xe mất cân bằng. Hai việc này bị cấm.",
+  "sai": "Đáp án đúng không gồm ý dùng điện thoại, dù ý đó nghe rất giống điều cấm; lệnh cấm cầm điện thoại thường gặp là của người lái."
+ },
+ "67": {
+  "vi": "Người ngồi sau mà bám hay kéo đẩy phương tiện khác thì cả hai xe dễ ngã, nên không được phép.",
+  "sai": "Xe hỏng cũng không phải lý do để bám, kéo hay đẩy."
+ },
+ "68": {
+  "vi": "Mũ chỉ bảo vệ đầu khi đúng quy chuẩn và cài quai; áp dụng cho cả người lái lẫn người ngồi sau.",
+  "sai": "Mũ không cài quai sẽ văng ra khi ngã, coi như không đội."
+ },
+ "69": {
+  "vi": "Chỉ được chở hai người khi có lý do đặc biệt: cấp cứu, áp giải, trẻ em dưới 12 tuổi, người già yếu, khuyết tật.",
+  "sai": "Người say rượu hay dùng ma túy không thuộc ngoại lệ."
+ },
+ "70": {
+  "vi": "Dàn hàng ngang, chở cồng kềnh, đứng trên xe, điều khiển sai tư thế đều chiếm đường hoặc làm mất lái. Cả ba nhóm đều cấm.",
+  "sai": ""
+ },
+ "71": {
+  "vi": "Dàn hàng ngang, lấn phần người đi bộ gây cản trở; che ô, đeo thiết bị âm thanh làm vướng tay, mất tập trung. Trợ thính được phép.",
+  "sai": ""
+ },
+ "72": {
+  "vi": "Đi dàn hàng ngang chiếm hết lòng đường, đi vào phần người đi bộ thì đe dọa họ, nên bị cấm.",
+  "sai": "Đi đúng làn và theo tín hiệu là nghĩa vụ phải làm, nên không thể chọn “cả hai ý”."
+ },
+ "73": {
+  "vi": "Ô đón gió làm xe chao đảo và che tầm nhìn người lái, nên người ngồi sau cũng không được dùng.",
+  "sai": "Trời mưa không có áo mưa cũng không phải ngoại lệ."
+ },
+ "74": {
+  "vi": "Người ngồi sau mô tô kéo xe đạp làm cả hai dễ mất thăng bằng và ngã, nên không được phép.",
+  "sai": "Đội mũ bảo hiểm hay đường vắng không làm việc kéo xe trở nên hợp lệ."
+ },
+ "75": {
+  "vi": "Người ngồi sau không đội mũ là lỗi của cả hai: người lái chở và người được chở, nên phạt cả hai.",
+  "sai": "Người lái không được vô can chỉ vì mũ không đội trên đầu mình."
+ },
+ "76": {
+  "vi": "Đi mô tô phải đội mũ chuẩn, cài quai, không cầm ô, điện thoại, thiết bị âm thanh.",
+  "sai": "Đội mũ tùy thời tiết hay tùy cảm giác an toàn đều sai: lúc nào cũng phải đội."
+ },
+ "77": {
+  "vi": "Xuống phà thì xe cơ giới và xe chuyên dùng xuống trước, xe thô sơ và người đi bộ sau để đỡ bị xe lớn chèn.",
+  "sai": "Nhớ ngược với phản xạ “người đi trước”."
+ },
+ "78": {
+  "vi": "Mỗi xe đi trong một làn, chuyển từng làn liền kề, có tín hiệu và giữ khoảng cách.",
+  "sai": "Ý chỉ cho chuyển làn khi vượt là quá hẹp; đi đè giữa hai làn thì sai."
+ },
+ "79": {
+  "vi": "Xe thô sơ chậm đi làn phải trong cùng, xe cơ giới nhanh hơn đi làn bên trái.",
+  "sai": "Đừng chọn ý cho xe cơ giới đi mọi làn."
+ },
+ "80": {
+  "vi": "Từ 22 giờ đến 05 giờ trong đô thị phải giữ yên tĩnh, nên xin vượt chỉ dùng đèn.",
+  "sai": "Dùng còi, dù kèm đèn, vẫn gây ồn lúc đêm."
+ },
+ "81": {
+  "vi": "Đủ an toàn thì giảm tốc, xi nhan phải, nép phải cho xe sau vượt.",
+  "sai": "Tăng tốc làm xe sau vượt lâu và nguy hiểm hơn."
+ },
+ "82": {
+  "vi": "Chưa an toàn thì bật xi nhan trái để báo xe sau đừng vượt.",
+  "sai": "Nhớ: xi nhan phải là mời vượt, xi nhan trái là chưa được."
+ },
+ "83": {
+  "vi": "Xe chuyển hướng cắt ngang dòng khác, nên phải nhường và chỉ đi khi không gây nguy hiểm.",
+  "sai": "Xi nhan chỉ báo ý định, không buộc ai phải dừng cho mình."
+ },
+ "84": {
+  "vi": "Làm đủ trình tự: quan sát, giữ khoảng cách, giảm tốc, báo rẽ liên tục, chuyển dần làn rồi mới rẽ.",
+  "sai": "Chỉ liếc gương rồi rẽ nhanh bỏ qua báo hiệu và xe phía sau."
+ },
+ "85": {
+  "vi": "Phía sau và hai bên có điểm mù, nên phải quan sát đủ, báo hiệu lùi và chỉ lùi khi chắc an toàn.",
+  "sai": "Chỉ nhìn phía sau rồi lùi chậm vẫn bỏ sót người, xe ở hai bên."
+ },
+ "86": {
+  "vi": "Đã không nhìn thấy phía sau thì không thể biết có người hay xe, nên cách an toàn là không lùi.",
+  "sai": "Lùi chậm hay bấm còi vẫn là lùi mò."
+ },
+ "87": {
+  "vi": "Đường hai chiều không có dải phân cách, muốn tránh nhau thì giảm tốc và nép về bên phải chiều đi của mình.",
+  "sai": "Tăng tốc khi tránh xe ngược chiều làm mất thời gian xử lý."
+ },
+ "88": {
+  "vi": "Xe gần chỗ tránh thì dễ lùi vào hơn; xe lên dốc khó dừng và khởi hành lại; xe vướng chướng ngại phải chờ. Ý “xuống nhường lên”, “vướng nhường thông” đều đúng.",
+  "sai": ""
+ },
+ "89": {
+  "vi": "Xe lên dốc khó dừng rồi đi tiếp và dễ tuột lùi, nên xe xuống dốc phải nhường.",
+  "sai": "Không cần đợi xe kia nháy đèn mới nhường."
+ },
+ "90": {
+  "vi": "Đường cong khuất tầm nhìn có thể có xe bất ngờ lao tới, nên phải quan sát, giảm tốc hoặc dừng.",
+  "sai": "Lấn làn ngược chiều để nhìn rộng hơn là tự đưa mình vào đầu xe đối diện."
+ },
+ "91": {
+  "vi": "Đang ở đường nhánh thì phải nhường mọi xe trên đường ưu tiên hoặc đường chính, dù họ đến từ trái hay phải.",
+  "sai": "Quy tắc bên phải không áp dụng khi mình đang ở đường không ưu tiên."
+ },
+ "92": {
+  "vi": "Trong vòng xuyến, xe đang chạy vòng đến từ bên trái mình; nhường họ trước thì vòng xuyến không bị kẹt. Nhớ: có vòng xuyến nhường trái.",
+  "sai": "Nhường bên phải là quy tắc cho ngã giao không có vòng xuyến."
+ },
+ "93": {
+  "vi": "Ngã giao thường dùng quy tắc bên phải để hai xe không tranh nhau. Nhớ: không vòng xuyến thì nhường phải.",
+  "sai": "Xin đường trước không cho quyền đi trước; nhường bên trái chỉ dùng ở vòng xuyến."
+ },
+ "94": {
+  "vi": "Đáp án đúng gắn mỗi xe với việc đang làm nhiệm vụ và có cả đoàn xe tang.",
+  "sai": "Ý đầu ghi xe không có tín hiệu ưu tiên; đoàn diễu hành không phải xe ưu tiên."
+ },
+ "95": {
+  "vi": "Xe ưu tiên làm nhiệm vụ cần đi nhanh nên được miễn tốc độ, đèn đỏ và được đi ngược chiều, kể cả làn khẩn cấp.",
+  "sai": ""
+ },
+ "96": {
+  "vi": "Nhường xe ưu tiên bằng cách giảm tốc, nép phải hoặc dừng.",
+  "sai": "Tăng tốc hay nép trái đều chắn đường xe ưu tiên."
+ },
+ "97": {
+  "vi": "Xe cảnh sát không bật tín hiệu ưu tiên thì đang đi như xe thường, nên được vượt khi an toàn.",
+  "sai": "Cứ thấy xe cảnh sát là không vượt là sai: quyền ưu tiên đi cùng tín hiệu."
+ },
+ "98": {
+  "vi": "Xe cứu thương đang phát tín hiệu là xe ưu tiên đang làm nhiệm vụ, người khác phải nhường, không được vượt.",
+  "sai": "“Được vượt khi bảo đảm an toàn” chỉ đúng khi xe trước không phát tín hiệu ưu tiên."
+ },
+ "99": {
+  "vi": "Không gác, không đèn chuông thì người lái phải tự kiểm tra: dừng trước vạch, nhìn hai phía rồi mới qua.",
+  "sai": "Chỉ nhìn rồi phóng nhanh mà không dừng là không đủ."
+ },
+ "100": {
+  "vi": "Có tín hiệu báo tàu thì dừng bên phải đường của mình, trước vạch dừng.",
+  "sai": "Dừng bên trái hay giữa đường sẽ chắn xe ngược chiều."
+ },
+ "101": {
+  "vi": "Tàu không thể phanh gấp, nên việc đầu tiên là báo cho tàu dừng ngay.",
+  "sai": "Đi tìm nhà ga hoặc tự sửa xe mất thời gian, tàu có thể đến trước."
+ },
+ "102": {
+  "vi": "Gác chắn ra hiệu, đèn đỏ kèm chuông, chắn đang hạ đều báo tàu sắp đến, gặp dấu hiệu nào cũng phải dừng trước vạch.",
+  "sai": ""
+ },
+ "103": {
+  "vi": "Trong hầm bật đèn chiếu gần, không dừng đỗ; hỏng xe thì đưa vào chỗ khẩn cấp và cảnh báo phía sau.",
+  "sai": "Đèn chiếu xa gây chói trong hầm, quay đầu lùi xe trong hầm rất nguy hiểm."
+ },
+ "104": {
+  "vi": "Xe mất phanh kéo bằng dây sẽ lao vào xe trước, thanh nối cứng giữ được khoảng cách.",
+  "sai": "Dây cáp dài bao nhiêu cũng không hãm được xe phía sau."
+ },
+ "105": {
+  "vi": "Chỉ kéo rơ moóc đúng thiết kế của xe và nối chắc chắn để không bung hay quá tải.",
+  "sai": "Không phải lắp phanh phụ hay trọng lượng tương đương là điều kiện chung."
+ },
+ "106": {
+  "vi": "Xe được kéo phải có người lái, hệ thống lái còn tốt, nối chắc, có biển và đèn cảnh báo hai đầu.",
+  "sai": "Một ô tô không được kéo nhiều xe, nên không chọn “cả hai ý”."
+ },
+ "107": {
+  "vi": "Chướng ngại, khuất tầm nhìn, cầu hẹp, hầm, vật nuôi, khách lên xuống xe đều là nguy cơ bất ngờ.",
+  "sai": ""
+ },
+ "108": {
+  "vi": "Có chướng ngại phía trước hoặc xe trước đang xin vượt thì chỗ bên trái không an toàn, không được vượt.",
+  "sai": "Xe trước đã xi nhan phải, nép phải là đang cho mình vượt."
+ },
+ "109": {
+  "vi": "Xe trước rẽ trái thì bên trái bị chiếm, xe chuyên dùng chắn bên trái cũng vậy, nên được vượt phải.",
+  "sai": "Xe trước chỉ đi sát lề trái chưa đủ để được vượt phải."
+ },
+ "110": {
+  "vi": "Giống ô tô: giảm tốc, xi nhan phải, nép phải cho tới khi xe sau qua.",
+  "sai": "Nép sang trái chắn đúng đường vượt; tăng tốc làm xe sau khó vượt."
+ },
+ "111": {
+  "vi": "Cao tốc cần tốc độ cao, nên xe chậm, mô tô, xe thô sơ, người đi bộ không được vào.",
+  "sai": "Xe máy chuyên dùng chạy được trên tốc độ tối thiểu thì không bị cấm vì lý do này."
+ },
+ "112": {
+  "vi": "Đi ngược chiều trên cao tốc rất nguy hiểm, nên xe ưu tiên chỉ được đi trên làn dừng khẩn cấp, nơi bình thường không có xe chạy.",
+  "sai": "Làn sát dải phân cách là làn tốc độ cao, đi ngược ở đó rất dễ đối đầu."
+ },
+ "113": {
+  "vi": "Xe trên cao tốc chạy rất nhanh, dừng đỗ, lùi hay quay đầu đều khiến xe sau không kịp tránh. Cả hai đều cấm.",
+  "sai": ""
+ },
+ "114": {
+  "vi": "Hỏng xe thì vào làn dừng khẩn cấp và bật đèn khẩn cấp; không vào được thì đặt cảnh báo phía sau và báo Cảnh sát giao thông.",
+  "sai": "Dừng ngay tại chỗ hay đưa vào làn xe chạy bên phải đều chắn dòng xe tốc độ cao."
+ },
+ "115": {
+  "vi": "Lỡ lối ra thì đi tiếp tới lối ra sau, vì trên cao tốc không được lùi hay quay đầu.",
+  "sai": "Lùi trên lề vẫn là lùi xe, xe phía sau không ngờ tới."
+ },
+ "116": {
+  "vi": "Làn dừng khẩn cấp phải để trống cho xe hỏng và xe cứu nạn, cứu thương, kể cả khi đang tắc.",
+  "sai": "Muốn thoát tắc nhanh không phải trường hợp khẩn cấp."
+ },
+ "117": {
+  "vi": "Nhập cao tốc phải báo hiệu, nhường xe đang chạy, giữ khoảng cách và lấy đà trên làn tăng tốc nếu có. Cả ba bước đều cần.",
+  "sai": ""
+ },
+ "118": {
+  "vi": "Nhớ mốc trưởng thành: đủ 18 tuổi mới được cấp bằng ô tô, kể cả xe tải hạng này.",
+  "sai": "Các mốc dưới 18 là tuổi chưa được lái ô tô."
+ },
+ "119": {
+  "vi": "Đủ 18 tuổi được lái mô tô, ô tô con và xe tải nhỏ. Đây là mốc cấp bằng phổ biến nhất.",
+  "sai": "Mốc 16 tuổi chỉ dành cho xe gắn máy."
+ },
+ "120": {
+  "vi": "Xe trên 29 chỗ, giường nằm chở rất đông người nên đòi độ chín cao nhất: đủ 27 tuổi.",
+  "sai": "Mốc 24 tuổi là cho xe khách cỡ vừa, chưa phải loại lớn nhất hay giường nằm."
+ },
+ "121": {
+  "vi": "Học thuộc cặp tuổi tối đa: nam đủ 57, nữ đủ 55 cho xe trên 29 chỗ và giường nằm.",
+  "sai": "Đừng chọn cặp 55 và 50, đó là số thấp hơn đáp án."
+ },
+ "122": {
+  "vi": "Xe trên 16 đến 29 chỗ cần đủ 24 tuổi. Nhớ cùng bậc thang: xe càng lớn, tuổi càng cao.",
+  "sai": ""
+ },
+ "123": {
+  "vi": "Từ 16 đến dưới 18 tuổi chỉ được đi xe gắn máy, loại yếu nhất có động cơ.",
+  "sai": "Mô tô đến 125 cm3 đã cần đủ tuổi trưởng thành, nên không được chọn."
+ },
+ "124": {
+  "vi": "Hạng A1 dành cho mô tô hai bánh nhỏ, không bao gồm mô tô ba bánh.",
+  "sai": "Câu hỏi “không được phép”, nên đừng chọn loại hai bánh đến 125 cm3 mà A1 được lái."
+ },
+ "125": {
+  "vi": "A1 là hạng nhỏ: mô tô hai bánh đến 125 cm3 hoặc điện đến 11 kW.",
+  "sai": "Xe ba bánh không thuộc A1, nên “cả hai ý” sai."
+ },
+ "126": {
+  "vi": "Hạng A là hạng mô tô lớn, lái được xe trên 125 cm3 và cả xe nhỏ hơn.",
+  "sai": "Chỉ chọn xe lớn là quên rằng hạng A bao luôn xe hạng A1."
+ },
+ "127": {
+  "vi": "Hạng B gồm ô tô con đến 08 chỗ và xe tải nhỏ đến 3.500 kg, nên chọn cả hai.",
+  "sai": ""
+ },
+ "128": {
+  "vi": "C1 ứng với xe tải tầm trung: trên 3.500 kg đến 7.500 kg.",
+  "sai": "Trên 7.500 kg là việc của hạng C, không phải C1."
+ },
+ "129": {
+  "vi": "Hạng C cao hơn C1, lái được xe tải trên 7.500 kg và cả nhóm của C1.",
+  "sai": "Chỉ chọn một khoảng tải trọng là bỏ sót phần còn lại."
+ },
+ "130": {
+  "vi": "D1 là xe khách nhỏ nhất trong các hạng D: trên 08 đến 16 chỗ.",
+  "sai": "Khoảng trên 16 đến 29 chỗ thuộc hạng D2."
+ },
+ "131": {
+  "vi": "D2 lái được xe trên 16 đến 29 chỗ và cả xe của D1, vì hạng cao bao hạng thấp.",
+  "sai": ""
+ },
+ "132": {
+  "vi": "D lái được xe trên 29 chỗ, giường nằm và cả xe trên 16 đến 29 chỗ.",
+  "sai": "Ý về đầu kéo, sơ mi rơ moóc thuộc nhóm hạng C kéo moóc, không thuộc hạng D."
+ },
+ "133": {
+  "vi": "Chữ E thêm sau nghĩa là kéo rơ moóc nặng: BE là xe hạng B kéo moóc trên 750 kg.",
+  "sai": "Ý xe khách nhiều chỗ thuộc các hạng D."
+ },
+ "134": {
+  "vi": "CE là hạng C kéo rơ moóc nặng, gồm cả đầu kéo kéo sơ mi rơ moóc.",
+  "sai": "Ý hạng D1 kéo moóc không liên quan tới chữ C."
+ },
+ "135": {
+  "vi": "DE là hạng D kéo rơ moóc nặng, gồm cả xe khách nối toa. Nhớ: D là chở người.",
+  "sai": "Đầu kéo kéo sơ mi rơ moóc thuộc CE, không phải DE."
+ },
+ "136": {
+  "vi": "Người học phải đi xe tập lái, đúng tuyến tập lái và có giáo viên ngồi bảo trợ tay lái.",
+  "sai": "Mang giấy phép xe tập lái không nằm trong điều kiện được hỏi ở đáp án đúng."
+ },
+ "137": {
+  "vi": "Người lái cần đủ tuổi, sức khỏe và bằng đúng loại, còn điểm, còn hạn.",
+  "sai": "Không cần đứng tên đăng ký xe, mượn xe vẫn lái được nếu đủ điều kiện."
+ },
+ "138": {
+  "vi": "Phải có đăng ký, bằng lái, kiểm định, bảo hiểm; giấy tờ đã tích hợp vào định danh điện tử thì xuất trình qua đó.",
+  "sai": ""
+ },
+ "139": {
+  "vi": "Sức khỏe không đạt, bằng cấp sai, hoặc bỏ không nhận bằng quá hạn tạm giữ đều làm bằng không còn giá trị.",
+  "sai": ""
+ },
+ "140": {
+  "vi": "Chưa bị trừ hết điểm mà giữ sạch đủ 12 tháng thì tự phục hồi đủ 12 điểm.",
+  "sai": "Điểm không bị mất vĩnh viễn, nên ý “không được phục hồi” sai."
+ },
+ "141": {
+  "vi": "Hết điểm thì phải chờ ít nhất 06 tháng rồi thi kiểm tra kiến thức, đạt mới lấy lại 12 điểm.",
+  "sai": "Chỉ không vi phạm trong 12 tháng là cách của người còn điểm, không dành cho người hết điểm."
+ },
+ "142": {
+  "vi": "Chưa làm thủ tục thu hồi thì trên giấy bạn vẫn là chủ xe và vẫn chịu trách nhiệm.",
+  "sai": "Đã bán hay cho nhưng chưa thu hồi đăng ký, biển số thì trách nhiệm chưa chấm dứt."
+ },
+ "143": {
+  "vi": "Xe kinh doanh vận tải, đầu kéo, cứu thương đều cần thiết bị giám sát hành trình, nên gộp cả hai ý.",
+  "sai": ""
+ },
+ "144": {
+  "vi": "Xe gắn máy và xe máy chuyên dùng yếu, chậm, nên tối đa 40 km/h.",
+  "sai": "Các mốc 50 và 60 km/h là của xe mô tô, ô tô trong khu dân cư."
+ },
+ "145": {
+  "vi": "Khu đông dân cư, đường đôi hay từ hai làn một chiều thoáng hơn, nên được tối đa 60 km/h.",
+  "sai": "Mức 50 km/h dành cho đường hai chiều hoặc chỉ có một làn."
+ },
+ "146": {
+  "vi": "Khu đông dân cư, đường hai chiều hoặc một làn dễ xung đột, nên tối đa 50 km/h.",
+  "sai": "Mức 60 km/h là của đường đôi hoặc từ hai làn một chiều."
+ },
+ "147": {
+  "vi": "Mức 50 km/h trên đường hẹp trong khu dân cư áp dụng cho ô tô, kể cả xe tải và xe khách lớn.",
+  "sai": "Xe gắn máy, xe máy chuyên dùng không được tới mức này vì trần của chúng thấp hơn."
+ },
+ "148": {
+  "vi": "Trên đường đôi trong khu dân cư, ô tô tải và xe khách lớn cũng được tối đa 60 km/h.",
+  "sai": "Xe gắn máy, xe máy chuyên dùng có trần thấp hơn, không theo loại đường."
+ },
+ "149": {
+  "vi": "Mức cao nhất 90 km/h dành cho xe gọn nhẹ: ô tô đến 28 chỗ và tải đến 3,5 tấn.",
+  "sai": "Xe khách lớn, xe buýt, mô tô nặng nề hoặc kém ổn định hơn nên thấp hơn."
+ },
+ "150": {
+  "vi": "Trên đường đôi, bậc 80 km/h là xe khách trên 28 chỗ và tải trên 3,5 tấn: nhóm “lớn hơn” của xe con.",
+  "sai": "Xe đến 28 chỗ, tải nhỏ được đi nhanh hơn mức này."
+ },
+ "151": {
+  "vi": "Trên đường đôi, bậc 70 km/h gồm xe buýt, đầu kéo, mô tô, xe chuyên dùng. Nhớ cụm “buýt, mô tô, đầu kéo”.",
+  "sai": "Xe trộn vữa, xi téc, kéo rơ moóc còn chậm hơn một bậc."
+ },
+ "152": {
+  "vi": "Bậc chậm nhất trên đường đôi, 60 km/h, là xe kéo moóc, kéo xe khác, trộn bê tông, xi téc: nặng và khó giữ.",
+  "sai": "Xe buýt, mô tô, đầu kéo thường được đi nhanh hơn nhóm này."
+ },
+ "153": {
+  "vi": "Đường hai chiều, bậc cao nhất 80 km/h vẫn thuộc xe đến 28 chỗ và tải đến 3,5 tấn.",
+  "sai": "Đừng nhầm với đường đôi: cùng 80 km/h ở đó lại là xe khách lớn, tải nặng."
+ },
+ "154": {
+  "vi": "Đường hai chiều, bậc 70 km/h là xe khách trên 28 chỗ và tải trên 3,5 tấn.",
+  "sai": "Đừng nhầm với đường đôi, nơi bậc 70 km/h là xe buýt, mô tô, đầu kéo."
+ },
+ "155": {
+  "vi": "Đường hai chiều, bậc 60 km/h gồm xe buýt, đầu kéo, mô tô, xe chuyên dùng.",
+  "sai": "Xe trộn, xi téc, kéo moóc ở bậc chậm hơn nữa."
+ },
+ "156": {
+  "vi": "Chậm nhất trên đường hai chiều, 50 km/h, là xe kéo moóc, kéo xe khác, trộn bê tông, xi téc.",
+  "sai": "Xe buýt và mô tô không thuộc bậc này."
+ },
+ "157": {
+  "vi": "Xe chở hàng bốn bánh gắn động cơ được tối đa 50 km/h khi chạy trong phạm vi, thời gian cho phép.",
+  "sai": "Xe gắn máy, xe máy chuyên dùng và xe chở người bốn bánh có mức riêng thấp hơn."
+ },
+ "158": {
+  "vi": "Học bậc thang khoảng cách: trên 80 đến 100 km/h thì giữ tối thiểu 70 m.",
+  "sai": "Mức 55 m là của bậc tốc độ chậm hơn."
+ },
+ "159": {
+  "vi": "Bậc nhanh nhất, trên 100 đến 120 km/h, cần quãng phanh dài nhất: 100 m.",
+  "sai": "Mức 70 m chỉ đủ cho bậc tốc độ chậm hơn liền kề."
+ },
+ "160": {
+  "vi": "Trên 60 đến 80 km/h giữ tối thiểu 55 m.",
+  "sai": "Mức 70 m là của bậc nhanh hơn kế tiếp."
+ },
+ "161": {
+  "vi": "Đúng 60 km/h thì khoảng cách tối thiểu là 35 m, bậc thấp nhất trong bảng.",
+  "sai": "Mức 55 m bắt đầu khi chạy trên 60 km/h."
+ },
+ "162": {
+  "vi": "Dưới 60 km/h không có số cố định, người lái tự giữ khoảng cách phù hợp theo mật độ và tình hình thực tế.",
+  "sai": ""
+ },
+ "163": {
+  "vi": "Biển nguy hiểm và cảnh báo nói phía trước có rủi ro, nên phải giảm tốc và sẵn sàng xử lý.",
+  "sai": "Biển chỉ dẫn hay biển hết lệnh cấm không báo trước mối nguy nào."
+ },
+ "164": {
+  "vi": "Xe đưa đón học sinh được tổ chức phân luồng và bố trí chỗ dừng đỗ ở trường, trên lộ trình.",
+  "sai": "Được ưu tiên tổ chức giao thông, không phải được cấp xe dẫn đường."
+ },
+ "165": {
+  "vi": "Người đi bộ, giao lộ, đường cua dốc, trường học, chợ, công trường, hiện trường tai nạn đều dễ phát sinh bất ngờ, nên phải giảm tốc.",
+  "sai": ""
+ },
+ "166": {
+  "vi": "Không có biển thì vẫn áp dụng quy định chung về tốc độ và khoảng cách, không phải muốn đi sao cũng được.",
+  "sai": "Đường nhánh cũng không được thả tốc độ."
+ },
+ "167": {
+  "vi": "Người xuống xe buýt có thể băng ra trước đầu xe buýt bất cứ lúc nào, nên phải quan sát, đi chậm hoặc dừng.",
+  "sai": "Vượt nhanh làm mình không kịp phanh khi có người bước ra."
+ },
+ "168": {
+  "vi": "Đón trả khách phải đúng nơi quy định, kèm hướng dẫn an toàn, giữ vệ sinh, đúng lộ trình.",
+  "sai": "Ý kia gần giống hệt nhưng cho đón trả theo yêu cầu khách, đó là chỗ sai."
+ },
+ "169": {
+  "vi": "Hàng cấm, hàng nguy hiểm sai quy định, động vật hoang dã đều là thứ pháp luật cấm vận chuyển tùy tiện.",
+  "sai": ""
+ },
+ "170": {
+  "vi": "Đe dọa, lôi kéo, ép khách và chuyển tải để né kiểm tra đều gây hại cho khách và trốn luật.",
+  "sai": "Cạnh tranh hay giảm giá để thu hút khách là kinh doanh bình thường."
+ },
+ "171": {
+  "vi": "Lái lâu sẽ buồn ngủ, mất tập trung, nên lái liên tục không quá 4 giờ.",
+  "sai": "Không được để tài xế tự quyết theo sức khỏe."
+ },
+ "172": {
+  "vi": "Cả ngày, tài xế kinh doanh vận tải làm việc không quá 10 giờ để tránh kiệt sức.",
+  "sai": "Đừng lẫn với giới hạn 4 giờ cho một lần lái liên tục."
+ },
+ "173": {
+  "vi": "Trước khi chạy, nhà xe kiểm tra an toàn xe và hướng dẫn khách an toàn, thoát hiểm.",
+  "sai": "Kiểm tra nhân thân, hành lý khách không phải việc của lái xe và phục vụ."
+ },
+ "174": {
+  "vi": "Chở học sinh cần thiết bị chống bỏ quên, dây đai hay ghế phù hợp tuổi, và xe đăng ký, giám sát đầy đủ.",
+  "sai": ""
+ },
+ "175": {
+  "vi": "Chở động vật sống cần giấy tờ, xe phù hợp loại vật, và giữ an toàn, phòng dịch, vệ sinh.",
+  "sai": ""
+ },
+ "176": {
+  "vi": "Hàng nguy hiểm phải có giấy phép, khi cần còn phải có người áp tải.",
+  "sai": "Ý “không phải bố trí áp tải” phủ nhận hẳn điều đó."
+ },
+ "177": {
+  "vi": "Xe nước ngoài phải theo luật Việt Nam, đi đúng tuyến được cấp phép; xe tay lái bên phải còn phải đi theo đoàn.",
+  "sai": ""
+ },
+ "178": {
+  "vi": "Xe máy, xe thô sơ chở khách, chở hàng phải kiểm tra xe, giấy tờ, xếp hàng an toàn và không chở quá.",
+  "sai": ""
+ },
+ "179": {
+  "vi": "Hàng quá khổ phải chạy đúng tốc độ trong giấy phép, có báo hiệu kích thước; người, xe hỗ trợ chỉ khi cần.",
+  "sai": "Ý kia bỏ báo hiệu kích thước và bắt buộc hỗ trợ mọi trường hợp."
+ },
+ "180": {
+  "vi": "Xe cứu hộ cần dấu hiệu nhận diện, thiết bị giám sát, và không chở quá khối lượng trên giấy kiểm định.",
+  "sai": ""
+ },
+ "181": {
+  "vi": "Đạo đức nghề tốt mang lại sự tôn trọng, tin dùng và nhiều khách hơn, đó là kết quả tự nhiên.",
+  "sai": "Giữ đạo đức nghề không được cộng điểm vào giấy phép lái xe."
+ },
+ "182": {
+  "vi": "Văn hóa giao thông là tuân thủ luật và biết nhường, giúp người khác.",
+  "sai": "Vắng Công an mà vượt đèn đỏ, bấm còi liên tục, không nhường đều là ích kỷ."
+ },
+ "183": {
+  "vi": "Rèn đạo đức gồm cả giữ xe, tiết kiệm, sống lành mạnh lẫn chấp hành luật, hợp tác. Hai ý đều đúng.",
+  "sai": ""
+ },
+ "184": {
+  "vi": "Người chở khách cần lịch sự, giúp người yếu thế và tự tu dưỡng bản thân. Gộp cả hai.",
+  "sai": ""
+ },
+ "185": {
+  "vi": "Văn hóa giao thông gồm hai mặt: chấp hành luật và ứng xử tử tế với nhau.",
+  "sai": "Chỉ chọn một mặt là thiếu."
+ },
+ "186": {
+  "vi": "Đi chậm qua vũng để nước không bắn vào người đi mô tô bên cạnh.",
+  "sai": "Lấn sang làn mô tô để né nước vừa sai làn vừa gây nguy hiểm."
+ },
+ "187": {
+  "vi": "Phóng nhanh, vượt đèn đỏ vừa thiếu văn hóa vừa phạm luật, nên chọn ý nói đủ cả hai.",
+  "sai": "Chỉ gọi là thiếu văn hóa thì bỏ mất phần vi phạm pháp luật."
+ },
+ "188": {
+  "vi": "Máu phun thành tia theo nhịp mạch là đứt động mạch, ép tại chỗ khó cầm, phải chặn động mạch phía trên vết thương.",
+  "sai": "Cầm máu trực tiếp hợp với vết chảy máu nhẹ hơn."
+ },
+ "189": {
+  "vi": "Văn hóa giao thông là hiểu và chấp hành luật, có trách nhiệm cộng đồng, biết nhường nhịn.",
+  "sai": "Chạy quá tốc độ, sai làn rõ ràng ngược lại."
+ },
+ "190": {
+  "vi": "Người có văn hóa tuân theo hiệu lệnh, tốc độ, biển báo và nhường người yếu thế.",
+  "sai": "Đội mũ chỉ nơi có biển bắt buộc là sai, mũ phải đội mọi lúc."
+ },
+ "191": {
+  "vi": "Đi bên phải, đúng làn, đội mũ chuẩn và cài quai là việc làm ở mọi nơi.",
+  "sai": "Chọn làn vắng mà đi hay chỉ đội mũ nơi có biển đều sai."
+ },
+ "192": {
+  "vi": "Đúng làn, đỗ đúng chỗ và đã uống rượu bia thì không lái.",
+  "sai": "Dù uống ít cũng không được lái; đỗ theo ý khách hay người thân là sai."
+ },
+ "193": {
+  "vi": "Còi chỉ để cảnh báo khi cần, không kéo dài và đúng âm lượng.",
+  "sai": "Không dùng còi chút nào cũng sai, vì có lúc cần còi để tránh tai nạn."
+ },
+ "194": {
+  "vi": "Gây hoặc liên quan tai nạn phải dừng xe cứu người, ở lại hiện trường và khai báo danh tính.",
+  "sai": ""
+ },
+ "195": {
+  "vi": "Người chứng kiến cần cứu người, báo tin, giữ hiện trường và tài sản, cung cấp thông tin.",
+  "sai": "Chụp ảnh rồi bỏ đi là bỏ mặc nạn nhân."
+ },
+ "196": {
+  "vi": "Trước khi hô hấp nhân tạo phải đặt nằm ngửa và thông đường thở, nếu không hơi không vào được phổi.",
+  "sai": "Ý chỉ có hô hấp nhân tạo thiếu bước thông đường thở."
+ },
+ "197": {
+  "vi": "Bỏ trốn hoặc cố ý không cứu làm nạn nhân mất cơ hội sống và né trách nhiệm, nên bị nghiêm cấm.",
+  "sai": "Không có chuyện tùy trường hợp mới cấm."
+ },
+ "198": {
+  "vi": "Người đi bộ đi đúng vạch dành cho họ được ưu tiên, người lái phải giảm tốc và nhường.",
+  "sai": "Bấm còi thúc hay vội mà đi tiếp đều ép người đi bộ vào nguy hiểm."
+ },
+ "199": {
+  "vi": "Dừng lại giúp nạn nhân và báo cơ quan chức năng là trách nhiệm của người đi đường.",
+  "sai": "Bỏ đi, đứng xem hay chỉ giúp người quen đều sai."
+ },
+ "200": {
+  "vi": "Ùn tắc thì kiên nhẫn theo hiệu lệnh, giữ bên phải và chừa đường cho chiều ngược lại.",
+  "sai": "Lấn làn hay leo vỉa hè làm tắc thêm."
+ },
+ "201": {
+  "vi": "Bấm còi thúc, leo vỉa hè, lấn trái để chen lên là thiếu văn hóa. Lưu ý câu hỏi tìm hành vi xấu.",
+  "sai": "Ý tuân theo hiệu lệnh là hành vi đúng, không phải thứ câu hỏi đang tìm."
+ },
+ "202": {
+  "vi": "Không tự câu thêm điện, giữ xe xa lửa, không để đồ dễ cháy, sạc đúng cách: tất cả đều phòng cháy.",
+  "sai": ""
+ },
+ "203": {
+  "vi": "Cần cả báo động, ngắt điện, gọi 114 lẫn chọn cách dập theo mức lửa.",
+  "sai": ""
+ },
+ "204": {
+  "vi": "Việc đầu tiên là đưa xe vào lề, tránh người và vật dễ cháy, tắt khóa điện để cắt nguồn gây cháy.",
+  "sai": "Gọi người, gọi lực lượng cứu hộ là việc sau khi xe đã ở chỗ an toàn."
+ },
+ "205": {
+  "vi": "Bỏng cần gọi cấp cứu, tách nguồn gây bỏng, làm mát bằng nước không quá lạnh, bù nước, giữ ấm.",
+  "sai": ""
+ },
+ "206": {
+  "vi": "Giữ chút tay ga để động cơ còn hãm xe, kết hợp cả phanh trước và sau để giảm tốc ổn định.",
+  "sai": "Nhả hết ga rồi tắt máy làm mất lực hãm của động cơ và khó kiểm soát xe."
+ },
+ "207": {
+  "vi": "Đạp hết phanh chân thì xe số tự động không lao đi khi vào số; kiểm tra số rồi mới lăn bánh.",
+  "sai": "Đạp ga lúc vào số làm xe chồm lên ngay."
+ },
+ "208": {
+  "vi": "Nhả phanh tay: bóp khóa hãm, đẩy cần về trước. Kẹt thì kéo cần về sau cho nhẹ lực rồi bóp.",
+  "sai": "Kéo cần về sau hết hành trình là kéo phanh, không phải nhả."
+ },
+ "209": {
+  "vi": "Trình tự đúng: đạp hết côn, vào số 1, nhả phanh tay, báo hiệu, lên ga, rồi nhả côn từ từ.",
+  "sai": "Ý sai nhả côn trước khi vào số, xe sẽ không vào số êm hoặc chết máy."
+ },
+ "210": {
+  "vi": "Quay đầu phải chậm, chọn chỗ được phép; nơi nguy hiểm thì để đầu xe về phía nguy hiểm vì mắt nhìn thấy được.",
+  "sai": "Đưa đuôi xe về phía nguy hiểm là lùi mù; tốc độ tối đa càng sai."
+ },
+ "211": {
+  "vi": "Chỉnh ghế để đạp phanh, ga thoải mái, lưng thẳng, tay đặt đối xứng kiểu mặt đồng hồ.",
+  "sai": "Ngồi sát vô lăng hay ngả sâu đều khó điều khiển."
+ },
+ "212": {
+  "vi": "Lên dốc cần lực kéo nên về số thấp ngay từ chân dốc; gần đỉnh đi chậm vì không thấy phía bên kia.",
+  "sai": "Tăng số cao làm xe yếu; tăng ga qua đỉnh dốc là đi mù."
+ },
+ "213": {
+  "vi": "Xuống dốc dài dùng số thấp để động cơ hãm cùng phanh chân.",
+  "sai": "Số cao hoặc số không làm mất lực hãm, phanh chịu hết và dễ cháy."
+ },
+ "214": {
+  "vi": "Muốn dừng khi xuống dốc: xi nhan phải, vào lề phải, phanh sớm và mạnh hơn, về số 1, dừng rồi mới về N.",
+  "sai": "Vào lề trái, xi nhan trái hoặc về N sớm đều sai."
+ },
+ "215": {
+  "vi": "Vào cua phải quan sát, báo hiệu, giảm tốc, về số thấp rồi đi với tốc độ hợp với độ cong để xe không văng.",
+  "sai": "Tăng tốc trong cua làm lực ly tâm lớn, xe dễ văng khỏi đường."
+ },
+ "216": {
+  "vi": "Rẽ phải: báo hiệu sớm, giảm tốc, nhìn trước, sau và bên phải rồi rẽ chậm.",
+  "sai": "Tăng tốc khi rẽ hoặc chuyển sang làn trái đều ngược."
+ },
+ "217": {
+  "vi": "Rẽ trái: báo hiệu, giảm tốc, sang làn trái rồi rẽ chậm.",
+  "sai": "Tăng tốc qua giao lộ và ngoặt sang phải lấy đà là nguy hiểm."
+ },
+ "218": {
+  "vi": "Rãnh lớn thì cho từng cầu xe qua từ từ: bánh trước xuống, lên, rồi bánh sau cũng từ từ.",
+  "sai": "Tăng số, tăng tốc cho bánh sau làm xe xóc mạnh, hỏng gầm."
+ },
+ "219": {
+  "vi": "Có chuông, chắn thì dừng và giữ phanh; không có thì quan sát, về số thấp, không đổi số khi đang qua ray.",
+  "sai": ""
+ },
+ "220": {
+  "vi": "Xe tự đổ chạy chậm chỗ xấu, đổ hàng trên nền cứng phẳng, kéo phanh, đổ xong mới hạ thùng.",
+  "sai": "Ý không cần hạ thùng khi chạy đường bằng là sai, thùng nâng rất dễ gây tai nạn."
+ },
+ "221": {
+  "vi": "Tăng số tuần tự từ thấp lên cao, mắt vẫn nhìn đường.",
+  "sai": "Cúi nhìn cần số là rời mắt khỏi đường."
+ },
+ "222": {
+  "vi": "Giảm số cũng không nhìn xuống, đi tuần tự từ cao xuống thấp và vù ga cho khớp tốc độ.",
+  "sai": "Cúi nhìn vị trí số là mất quan sát."
+ },
+ "223": {
+  "vi": "Xuống dốc dài: số thấp hãm bằng động cơ, thêm phanh chân vừa phải.",
+  "sai": "Cắt côn hay lên số cao làm mất lực hãm của động cơ."
+ },
+ "224": {
+  "vi": "Qua ngập: ước lượng độ sâu trước, số thấp, giữ đều ga và vững lái.",
+  "sai": "Tăng giảm ga liên tục hay đạp côn dễ làm nước lọt vào ống xả, chết máy."
+ },
+ "225": {
+  "vi": "Gặp xe ngược chiều ban đêm thì hạ đèn gần và nhìn chếch về phải để không bị chói.",
+  "sai": "Bật đèn xa làm người kia lóa; nhìn thẳng vào đèn thì mình lóa."
+ },
+ "226": {
+  "vi": "Đường trơn cần mọi thao tác êm: đi vệt xe trước, số thấp, gài cầu, giữ đều ga, không đánh lái ngoặt hay phanh gấp.",
+  "sai": "Ý sai cũng mở đầu giống hệt nhưng kết bằng đánh lái ngoặt, phanh gấp làm xe trượt."
+ },
+ "232": {
+  "vi": "Xăng sinh học và khí sinh học cháy ít gây ô nhiễm hơn xăng, dầu thường.",
+  "sai": "Xăng, dầu diesel là nhiên liệu hóa thạch, không thuộc loại giảm ô nhiễm."
+ },
+ "233": {
+  "vi": "Bảo dưỡng, chọn lộ trình, đủ áp suất lốp, tốc độ hợp lý đều giúp đỡ tốn xăng.",
+  "sai": ""
+ },
+ "234": {
+  "vi": "Phải nhìn trước, sau và bên mở cửa trước đã, rồi mở hé để xe phía sau kịp nhận ra, an toàn mới mở đủ để xuống.",
+  "sai": "Mở cửa trước rồi mới nhìn thì xe phía sau đã có thể đâm vào cửa."
+ },
+ "235": {
+  "vi": "Cần cả hai việc: dừng quan sát rồi mới qua, và nếu có tàu thì chờ tàu đi hết.",
+  "sai": ""
+ },
+ "236": {
+  "vi": "Cách làm trong đề đủ các bước: giảm tốc, dừng, nhìn hai phía, có tàu thì chờ. Vì vậy là đúng.",
+  "sai": "Thấy tàu còn xa mà tăng tốc vượt là đánh cược, khó ước lượng tốc độ tàu."
+ },
+ "237": {
+  "vi": "Đường trơn thì về số thấp cho động cơ hãm, phanh chân nhẹ.",
+  "sai": "Giữ số D kèm phanh đỗ dễ khóa bánh; về N mất lực hãm."
+ },
+ "238": {
+  "vi": "Muốn chỉnh ghế khi máy đang nổ, cần số ở N hoặc P để xe không tự chạy nếu chạm ga.",
+  "sai": "Số D, số 1 hay R đều có thể làm xe lao đi."
+ },
+ "239": {
+  "vi": "Xe số tự động không có côn, chỉ dùng chân phải cho cả ga lẫn phanh, chân trái nghỉ.",
+  "sai": "Hai chân hai bàn đạp dễ đạp cùng lúc khi hoảng."
+ },
+ "240": {
+  "vi": "Khó nhìn thì đi chậm, giữ xa xe trước, bật đèn sương mù và đèn chiếu gần.",
+  "sai": "Bám đuôi theo đèn hậu xe trước sẽ không kịp phanh."
+ },
+ "241": {
+  "vi": "Bị chói thì giảm tốc, giữ lái và nhìn chếch về lề phải để còn thấy đường.",
+  "sai": "Bật pha đáp trả làm cả hai cùng lóa."
+ },
+ "242": {
+  "vi": "Nhả hết ga rồi dùng cả hai phanh cho lực bám lớn nhất, xe cân bằng.",
+  "sai": "Chỉ một phanh thì quãng dừng dài hơn và dễ trượt."
+ },
+ "243": {
+  "vi": "Đường ổ gà thì đi chậm, số thấp, giữ đều ga.",
+  "sai": "Lướt nhanh hay đánh lái liên tục làm hỏng lốp, mất lái."
+ },
+ "244": {
+  "vi": "Mưa to, sương mù: đèn chiếu gần, đèn vàng, gạt nước, đi chậm, tìm chỗ an toàn dừng và bật đèn khẩn cấp.",
+  "sai": "Đèn chiếu xa phản ngược vào sương mưa làm càng khó thấy."
+ },
+ "245": {
+  "vi": "Mưa làm đường trơn, tầm nhìn kém, nên đi chậm, thao tác êm, bật đèn chiếu gần và gạt nước.",
+  "sai": "Đèn chiếu xa gây chói và phản quang trong mưa; phanh gấp dễ trượt."
+ },
+ "246": {
+  "vi": "Lùi xe cần nhìn hai bên và phía sau, có tín hiệu và đi với tốc độ phù hợp.",
+  "sai": "Các ý còn lại nhìn phía trước và lùi nhanh, đều ngược với an toàn."
+ },
+ "247": {
+  "vi": "Khu đông người cần cả đi chậm nhường người đi bộ lẫn đi đúng làn.",
+  "sai": ""
+ },
+ "248": {
+  "vi": "Vào cao tốc: báo hiệu, nhường xe đang chạy, lấy đà trên làn tăng tốc rồi nhập.",
+  "sai": "Nhập ngay hoặc giảm tốc khi nhập đều nguy hiểm vì dòng xe chạy rất nhanh."
+ },
+ "249": {
+  "vi": "Ra cao tốc: tìm biển lối ra sớm, báo hiệu, chuyển dần sang phải, giảm tốc trên làn giảm tốc.",
+  "sai": "Lỡ lối ra mà lùi xe là điều cấm trên cao tốc."
+ },
+ "250": {
+  "vi": "Làn khẩn cấp chỉ dành cho sự cố, tai nạn, tình huống bất khả kháng.",
+  "sai": "Nghỉ ngơi, chụp ảnh, vệ sinh không phải khẩn cấp."
+ },
+ "251": {
+  "vi": "Xe kéo moóc dài, nhiều điểm mù: giữ khoảng cách, xin vượt, vượt dứt khoát, thấy trống mới về làn.",
+  "sai": ""
+ },
+ "252": {
+  "vi": "Về số thấp để động cơ hãm xe, đạp phanh vừa phải. Xe số tự động xuống dốc cũng cần số thấp.",
+  "sai": "Về số N làm mất lực hãm của động cơ, phanh dễ quá nhiệt."
+ },
+ "253": {
+  "vi": "Xe trên đường chính được ưu tiên, nên xe từ đường nhánh giảm tốc, báo hiệu và nhường xe đến từ mọi hướng.",
+  "sai": "Nhường hay không chẳng phụ thuộc kích thước xe."
+ },
+ "254": {
+  "vi": "Dùng điện thoại lấy mất tay và mắt, nên phải dừng ở nơi cho phép rồi mới dùng.",
+  "sai": "Chỉ giảm tốc mà vẫn vừa lái vừa gọi thì vẫn mất tập trung."
+ },
+ "255": {
+  "vi": "Chỉ bóp phanh trước, nhất là khi phanh gấp, dễ làm bánh trước khóa và xe đổ.",
+  "sai": "Phanh đồng thời cả hai phanh là cách đúng, không phải thói quen xấu."
+ },
+ "256": {
+  "vi": "Nhìn trước, sau và phía mở cửa, mở hé rồi mới mở đủ để xuống.",
+  "sai": "Bỏ quan sát phía sau dễ làm xe máy đâm vào cửa."
+ },
+ "257": {
+  "vi": "Quay đầu mô tô cần xi nhan, chọn chỗ được phép, quan sát và nhường. Cả ba đều đúng.",
+  "sai": ""
+ },
+ "258": {
+  "vi": "Tay ga điều chỉnh công suất động cơ, nhờ đó cho xe tiến và thay đổi tốc độ.",
+  "sai": "Xe mô tô hai bánh thông thường không lùi bằng tay ga."
+ },
+ "259": {
+  "vi": "Gương giúp thấy phía sau hai bên trước khi chuyển hướng.",
+  "sai": "Phía trước đã nhìn trực tiếp; gương một bên thì thiếu bên kia."
+ },
+ "260": {
+  "vi": "Tăng ga từ từ để xe không chồm lên; cần giảm thì nhả ga thật nhanh để xe bớt tốc ngay.",
+  "sai": "Đừng chọn “giảm ga từ từ”: khi cần chậm lại, ga phải được nhả ngay."
+ },
+ "261": {
+  "vi": "Đường hẹp: đi chậm, nhìn trước, tránh bóp phanh trước gấp, giữ người thẳng theo xe.",
+  "sai": ""
+ },
+ "262": {
+  "vi": "Ô tô điện đổ đèo cần kiểm tra pin, dùng phanh tái sinh khi nhả ga và rà phanh chân khi cần.",
+  "sai": ""
+ },
+ "263": {
+  "vi": "Đi qua ngập với xe điện phải biết giới hạn ngập của xe, đi đều, chậm, không tạo sóng.",
+  "sai": ""
+ },
+ "264": {
+  "vi": "Lau que trước rồi cắm lại mới đọc đúng; dầu phải nằm giữa vạch tối thiểu và tối đa.",
+  "sai": "Rút ra đọc ngay thì dầu văng bám làm sai; dầu ở đúng một vạch cực trị chưa phải chuẩn."
+ },
+ "265": {
+  "vi": "Kính, phanh, lái, còi, đèn, giảm thanh, giảm khói đều là điều kiện bắt buộc, nên gộp cả hai.",
+  "sai": ""
+ },
+ "266": {
+  "vi": "Giảm thanh chống ồn, là bộ phận bắt buộc của mọi mô tô, ô tô.",
+  "sai": "Không có trường hợp được miễn."
+ },
+ "267": {
+  "vi": "Ô tô cần đèn gần, xa, biển số, đèn hãm và đèn tín hiệu.",
+  "sai": "Dàn đèn pha trên nóc là đồ lắp thêm, không bắt buộc."
+ },
+ "268": {
+  "vi": "Kính chắn gió phải là kính an toàn nhiều lớp, không nứt, không méo hình.",
+  "sai": "Ý “trong suốt” thiếu yêu cầu kính an toàn nhiều lớp."
+ },
+ "269": {
+  "vi": "Cả bánh xe chắc, đúng quy cách lẫn lốp đủ, đúng cỡ, đủ hơi đều cần.",
+  "sai": ""
+ },
+ "270": {
+  "vi": "Lái phải chính xác, nhẹ, không vướng bộ phận khác và hai bên nặng nhẹ như nhau. Cả hai đúng.",
+  "sai": ""
+ },
+ "271": {
+  "vi": "Bảo dưỡng giữ xe tốt, lâu mòn, phát hiện hỏng sớm. Hai ý bổ sung cho nhau.",
+  "sai": ""
+ },
+ "272": {
+  "vi": "Động cơ diesel tự cháy do nén, không có tia lửa điện. Vì vậy loại ý nào có “tia lửa điện”.",
+  "sai": "Hai ý kia đưa “không có tia lửa điện” vào, đó là chuyện của máy xăng."
+ },
+ "273": {
+  "vi": "Ống xả không được gây cháy hay ảnh hưởng người ngồi, cũng không được phả khói ra trước hay bên phải.",
+  "sai": ""
+ },
+ "274": {
+  "vi": "Dây đai tốt phải khóa giữ chặt khi bị giật đột ngột.",
+  "sai": "Ý ghi “cơ cấu hãm mở ra khi giật” làm dây mất tác dụng, đó là chỗ sai."
+ },
+ "275": {
+  "vi": "Tên nói luôn đáp án: 4 kỳ là pít tông đi 4 hành trình, có một lần sinh công.",
+  "sai": "2 hành trình là động cơ loại khác."
+ },
+ "276": {
+  "vi": "Bôi trơn là đưa dầu tới chi tiết để giảm ma sát, làm mát, làm sạch, chống gỉ.",
+  "sai": "Cung cấp nhiên liệu là việc của hệ thống nhiên liệu."
+ },
+ "277": {
+  "vi": "Học thuộc: ô tô tải dùng không quá 25 năm kể từ năm sản xuất, lâu hơn xe chở người nhiều chỗ.",
+  "sai": "Các số nhỏ hơn thấp hơn niên hạn của xe tải."
+ },
+ "278": {
+  "vi": "Xe chở người trên 8 chỗ có niên hạn 20 năm, ngắn hơn xe tải vì chở người.",
+  "sai": "25 năm là của xe tải."
+ },
+ "279": {
+  "vi": "Động cơ đốt nhiên liệu sinh nhiệt, biến nhiệt thành chuyển động: nhiệt năng sang cơ năng.",
+  "sai": "Ý ngược, cơ năng thành nhiệt năng, là sai."
+ },
+ "280": {
+  "vi": "Truyền lực đúng như tên: đưa mô men từ động cơ tới bánh chủ động.",
+  "sai": "Đổi hướng là hệ thống lái; dừng xe là phanh."
+ },
+ "281": {
+  "vi": "Côn dùng để nối hoặc ngắt giữa động cơ và hộp số. Nhớ chữ “ngắt”.",
+  "sai": "Truyền giữa các trục lệch góc là trục các đăng."
+ },
+ "282": {
+  "vi": "Hộp số đổi mô men, ngắt truyền động và cho xe lùi. Nhớ chữ “lùi”.",
+  "sai": "Cho hai bánh quay tốc độ khác nhau là việc của bộ vi sai."
+ },
+ "283": {
+  "vi": "Lái là để đổi hướng hoặc giữ hướng.",
+  "sai": "Hai ý kia nói thay đổi mô men, thuộc hệ thống truyền lực."
+ },
+ "284": {
+  "vi": "Phanh giảm tốc, dừng xe và giữ xe đứng yên trên dốc.",
+  "sai": "Đổi hướng là hệ thống lái, ngắt truyền động là côn."
+ },
+ "285": {
+  "vi": "Đèn phanh báo cho xe sau biết mình đang giảm tốc; bộ đề tính thêm cả tác dụng định vị ban đêm.",
+  "sai": ""
+ },
+ "291": {
+  "vi": "Ắc quy là kho trữ điện, cấp điện khi máy phát chưa chạy.",
+  "sai": "Trợ lực phanh, giữ ổn định, hỗ trợ ngang dốc là việc của hệ thống khác."
+ },
+ "292": {
+  "vi": "Máy phát tạo ra điện khi động cơ chạy, cấp cho phụ tải và nạp ắc quy.",
+  "sai": "“Tích trữ điện” là việc của ắc quy, máy phát không tích trữ."
+ },
+ "293": {
+  "vi": "Dây đai giữ người trên ghế khi xe dừng đột ngột.",
+  "sai": "Ổn định xe khi vào cua không phải việc của dây đai."
+ },
+ "294": {
+  "vi": "Túi khí bung ra làm đệm, giảm va đập và hấp thụ lực.",
+  "sai": "Giữ chặt người trên ghế là việc của dây đai, không phải túi khí."
+ }
+}

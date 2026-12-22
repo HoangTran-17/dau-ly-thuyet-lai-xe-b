@@ -7,16 +7,16 @@
 <style>
 :root{--bg:#f4f6f9;--card:#fff;--fg:#14181d;--muted:#5b6672;--line:#dde3ea;--brand:#0b63c5;--bf:#fff;--ok:#1a7f45;--okb:#e6f5ec;--bad:#c42b1c;--badb:#fdeceb;--warn:#8a5a00;--warnb:#fff4dc}
 @media(prefers-color-scheme:dark){:root{--bg:#11151a;--card:#1a2027;--fg:#e8edf2;--muted:#9aa7b4;--line:#2a333d;--brand:#4a9ae8;--bf:#06243f;--ok:#6ee7a5;--okb:#12331f;--bad:#ff8a7a;--badb:#3a1a16;--warn:#f0c674;--warnb:#3a2e12}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:0 14px 24px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%;padding:0 14px 24px}
 .wrap{max-width:640px;margin:0 auto}header{position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:12px;z-index:3;display:flex;gap:8px;align-items:center}
-h1{font-size:18px;margin:0;flex:1}h2{font-size:16px;margin:16px 0 8px}
+h1{font-size:21px;font-weight:700;line-height:1.3;margin:0;flex:1}h2{font-size:18px;font-weight:600;margin:18px 0 8px}.gt{border-top:1px solid var(--line);margin-top:10px;padding-top:4px}.gt p{margin:6px 0}
 button,select,input,textarea{font:inherit;color:inherit}button{min-height:44px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);cursor:pointer}
 .pri{background:var(--brand);color:var(--bf);border-color:transparent;font-weight:600}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sp{flex:1}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
 .warn{border-color:#d33;background:#fff0f0;color:#600}
-.tile{display:block;width:100%;text-align:left;margin-bottom:10px;padding:14px}.tile b{display:block}.tile span{color:var(--muted);font-size:14px}.tile.pri span{color:var(--bf)}
+.tile{display:block;width:100%;text-align:left;margin-bottom:10px;padding:14px}.tile b{display:block}.tile span{color:var(--muted);font-size:15px}.tile.pri span{color:var(--bf)}
 .pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:1px 9px;font-size:12px;color:var(--muted)}.pill.l{background:var(--badb);color:var(--bad);border-color:transparent;font-weight:600}
-.q{font-weight:600;margin:8px 0 10px}.imgs img{max-width:100%;border-radius:8px;background:#fff;margin-bottom:8px}
+.q{font-size:18px;font-weight:600;line-height:1.5;margin:8px 0 12px}.imgs img{max-width:100%;border-radius:8px;background:#fff;margin-bottom:8px}
 .a{display:block;width:100%;text-align:left;margin-bottom:8px;white-space:normal}.a.sel{outline:2px solid var(--brand)}.a.ok{background:var(--okb);border-color:var(--ok)}.a.no{background:var(--badb);border-color:var(--bad)}
 .note{background:var(--warnb);color:var(--warn);border-radius:10px;padding:8px 10px;font-size:14px;margin-top:8px}.big{font-size:28px;font-weight:700}
 .bars{display:flex;gap:6px;align-items:flex-end;height:100px}.bars div{flex:1;text-align:center;font-size:11px;color:var(--muted)}.bars i{display:block;background:var(--brand);border-radius:4px 4px 0 0;min-height:2px}
@@ -28,7 +28,7 @@ textarea{width:100%;height:90px;border-radius:10px;border:1px solid var(--line);
 <header><button id="back" style="display:none">←</button><h1 id="title">Học lái xe B</h1></header>
 <main id="app"></main></div>
 <script>
-const DATA=/*__DATA__*/[];const IMG=/*__IMG__*/{};const MEO=/*__MEO__*/[];
+const DATA=/*__DATA__*/[];const IMG=/*__IMG__*/{};const MEO=/*__MEO__*/[];const GT=/*__GT__*/{};
 const { dayNumber: dnum, shuffle, recordAnswer, studyPlan, recordCriticalAnswer, masteredCritical, makeExam, gradeExam } = /*__RULES__*/null;
 const CHN={I:'Quy tắc giao thông',II:'Văn hóa, đạo đức',III:'Kỹ thuật lái xe',IV:'Cấu tạo, sửa chữa',V:'Biển báo',VI:'Sa hình'};
 const by={};DATA.forEach(q=>by[q.n]=q);const ALL=DATA.map(q=>q.n);const LIET=DATA.filter(q=>q.liet).map(q=>q.n);
@@ -113,12 +113,13 @@ function quiz(list,o){
     if(o.again){if(o.again(c.n,ok))q.push(c.n)}
     else if(!ok&&o.retry&&!retried[c.n]){retried[c.n]=1;q.push(c.n)}
     const tp=tipsFor(c.n);
-    document.getElementById('fb').innerHTML='<p class="'+(ok?'ok-t':'bad-t')+'"><b>'+(ok?'✅ Đúng':'❌ Sai')+'</b></p>'+(tp.length?'<div class="note">💡 '+tp.map(t=>esc(t.meo)).join('<br>')+'</div>':'')+'<p><button class="pri" id="nx">'+(i+1>=q.length?'Xong':'Tiếp →')+'</button></p>';
+    document.getElementById('fb').innerHTML='<p class="'+(ok?'ok-t':'bad-t')+'"><b>'+(ok?'✅ Đúng':'❌ Sai')+'</b></p>'+giaiThich(c.n)+(tp.length?'<div class="note">💡 '+tp.map(t=>esc(t.meo)).join('<br>')+'</div>':'')+'<p><button class="pri" id="nx">'+(i+1>=q.length?'Xong':'Tiếp →')+'</button></p>';
     document.getElementById('nx').onclick=()=>{i++;draw()};
   }
   function fin(){app.innerHTML='<div class="card"><div class="big">'+right+'/'+done+' đúng</div><p class="m">Câu sai đã chuyển về hộp 1, sẽ quay lại sớm.</p><button class="pri" id="h">Về trang chính</button></div>';document.getElementById('h').onclick=home}
   draw();
 }
+function giaiThich(n){const g=GT[n];return g?'<div class="gt"><p>'+esc(g.vi)+'</p>'+(g.sai?'<p><b>Dễ nhầm:</b> '+esc(g.sai)+'</p>':'')+'<p class="m">Giải thích do Claude viết, đáp án theo bộ 600 câu.</p></div>':''}
 function lietMode(){
   const rec=(n,ok)=>{recordCriticalAnswer(S.liet,n,ok);record(n,ok)};
   const todo=LIET.filter(n=>(S.liet[n]||0)<3);
