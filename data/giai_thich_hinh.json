@@ -1,0 +1,1266 @@
+{
+ "36": {
+  "vi": "Cảnh sát dang ngang hai tay: người ở phía trước và sau lưng phải dừng, người ở bên phải và bên trái được đi các hướng.",
+  "sai": "Đừng nhớ ngược: chặn trước, sau; mở hai bên."
+ },
+ "37": {
+  "vi": "Gậy giơ thẳng đứng là hiệu lệnh dừng cho mọi hướng. Riêng xe đã ở trong khu vực giao nhau được đi tiếp để thoát ra.",
+  "sai": "Mũi tên trên bục không phải hiệu lệnh cho rẽ phải."
+ },
+ "227": {
+  "vi": "Vòng tròn có dấu chấm than, hai cung hai bên và chữ BRAKE là ký hiệu phanh; đáp án ở đây là đang sử dụng phanh đỗ.",
+  "sai": ""
+ },
+ "228": {
+  "vi": "Hình bình dầu đang nhỏ giọt màu đỏ báo áp suất dầu bôi trơn thấp.",
+  "sai": "Đây là bình dầu máy, không phải dầu phanh hay nước làm mát."
+ },
+ "229": {
+  "vi": "Hình xe nhìn từ trên xuống có cửa mở ra hai bên: có cửa chưa đóng hoặc đóng chưa chặt.",
+  "sai": ""
+ },
+ "230": {
+  "vi": "Hình người ngồi có dây vắt chéo qua thân: người lái và người ngồi ghế trước chưa cài dây an toàn.",
+  "sai": "Đừng nhầm với đèn túi khí."
+ },
+ "231": {
+  "vi": "Hình cột bơm xăng báo nhiên liệu sắp hết.",
+  "sai": ""
+ },
+ "286": {
+  "vi": "Nhiệt kế ngâm trong làn sóng nước báo nước làm mát động cơ quá nóng.",
+  "sai": ""
+ },
+ "287": {
+  "vi": "Hình khối động cơ màu vàng báo cần kiểm tra động cơ.",
+  "sai": ""
+ },
+ "288": {
+  "vi": "Mặt cắt lốp xe có dấu chấm than báo áp suất lốp không đủ.",
+  "sai": ""
+ },
+ "289": {
+  "vi": "Chữ ABS trong vòng tròn báo hệ thống chống bó cứng phanh bị lỗi.",
+  "sai": ""
+ },
+ "290": {
+  "vi": "Xe số tự động dùng chìa khóa thông minh phải đạp hết bàn đạp phanh thì mới khởi động được, đồng thời giữ xe không trôi.",
+  "sai": ""
+ },
+ "295": {
+  "vi": "Hình vô lăng kèm dấu chấm than báo hệ thống lái gặp sự cố.",
+  "sai": ""
+ },
+ "296": {
+  "vi": "Thiết bị hình thoi có trục vít và tay quay là con kích, dùng để nâng xe.",
+  "sai": "Nó nâng xe, không phải dụng cụ vặn ốc bánh."
+ },
+ "297": {
+  "vi": "Đây là búa thoát hiểm, đầu búa nhọn, dùng để phá kính xe khi khẩn cấp.",
+  "sai": ""
+ },
+ "298": {
+  "vi": "Bình màu đỏ có van và tay bóp là bình chữa cháy, dùng khi xe hỏa hoạn.",
+  "sai": ""
+ },
+ "299": {
+  "vi": "Hai tam giác đỏ lồng nhau là nút đèn cảnh báo nguy hiểm, bật khi xe gặp tình huống nguy hiểm.",
+  "sai": ""
+ },
+ "300": {
+  "vi": "Chữ ECO trên nền xanh là viết tắt của chế độ lái tiết kiệm nhiên liệu đang bật.",
+  "sai": ""
+ },
+ "301": {
+  "vi": "Biển 1 vẽ ô tô con trong vòng tròn đỏ gạch chéo: cấm xe cơ giới, trừ xe máy hai bánh, xe gắn máy và xe ưu tiên.",
+  "sai": "Biển 2 và 3 chỉ cấm những loại xe được vẽ trên biển."
+ },
+ "302": {
+  "vi": "Biển 1 cấm ô tô nói chung nên gồm ô tô tải; biển 2 vẽ xe khách và xe tải nên cũng cấm ô tô tải.",
+  "sai": "Biển 3 vẽ xe kéo rơ moóc, không phải cấm mọi xe tải."
+ },
+ "303": {
+  "vi": "Biển 2 vẽ xe tải, hiệu lực cấm cả máy kéo; biển 3 vẽ máy kéo nên cấm trực tiếp.",
+  "sai": "Biển 1 chỉ vẽ xe mô tô."
+ },
+ "304": {
+  "vi": "Biển 1 cấm mô tô và biển 2 cấm ô tô; cả hai đều áp dụng cho mô tô ba bánh chở hàng.",
+  "sai": "Biển 3 cấm xe tải, không nhằm vào mô tô ba bánh."
+ },
+ "305": {
+  "vi": "Biển 1 cấm mô tô, biển 2 cấm ô tô; không biển nào cấm xe gắn máy nên xe gắn máy đi được cả hai.",
+  "sai": "Xe gắn máy khác với xe mô tô trên biển 1."
+ },
+ "306": {
+  "vi": "Chỉ biển 1 vẽ người đi mô tô hai bánh trong vòng tròn đỏ gạch chéo.",
+  "sai": "Biển cấm ô tô (biển 2) không cấm mô tô hai bánh."
+ },
+ "307": {
+  "vi": "Biển 2 cấm ô tô, biển 3 cấm xe tải, đều không nhắm vào mô tô hai bánh; biển 1 mới cấm mô tô.",
+  "sai": ""
+ },
+ "308": {
+  "vi": "Biển 1 nền trắng viền xanh, gạch chéo đen là hết cấm vượt; biển 3 chỉ cấm xe tải vượt. Vì vậy ô tô con được vượt.",
+  "sai": "Biển 2 hai ô tô con trong vòng đỏ cấm cả ô tô con vượt."
+ },
+ "309": {
+  "vi": "Biển 2 viền đỏ vẽ hai ô tô con, xe bên trái màu đỏ: cấm ô tô vượt nhau.",
+  "sai": "Biển 3 có hình xe tải màu đỏ nên chỉ cấm xe tải vượt."
+ },
+ "310": {
+  "vi": "Biển 2 cấm mọi ô tô vượt nên gồm cả xe tải; biển 3 vẽ xe tải màu đỏ, cấm riêng xe tải vượt.",
+  "sai": "Biển 1 là hết cấm vượt, không cấm ai."
+ },
+ "311": {
+  "vi": "Biển 1 cấm ô tô vượt nói chung, biển 2 cấm xe tải vượt, nên cả hai đều cấm xe tải vượt.",
+  "sai": ""
+ },
+ "312": {
+  "vi": "Biển 2 chỉ cấm xe tải vượt (xe tải vẽ màu đỏ), nên ô tô con vẫn được vượt.",
+  "sai": "Biển 1 cấm cả ô tô con vượt."
+ },
+ "313": {
+  "vi": "Biển 2 vẽ mũi tên hình chữ U bị gạch chéo: cấm quay đầu xe.",
+  "sai": "Biển 1 mũi tên rẽ trái là cấm rẽ trái."
+ },
+ "314": {
+  "vi": "Biển 1 vẽ mũi tên rẽ trái bị gạch chéo: cấm rẽ trái.",
+  "sai": "Biển 2 mũi tên chữ U cấm quay đầu, không cấm rẽ trái."
+ },
+ "315": {
+  "vi": "Biển 2 chỉ cấm quay đầu (mũi tên chữ U), không cấm rẽ trái.",
+  "sai": "Biển 1 cấm rẽ trái."
+ },
+ "316": {
+  "vi": "Biển 1 cấm mọi xe rẽ trái; biển 2 vẽ thêm ô tô, cấm ô tô rẽ trái và quay đầu. Cả hai đều cấm ô tô rẽ trái.",
+  "sai": ""
+ },
+ "317": {
+  "vi": "Biển 1 cấm rẽ phải, biển 2 cấm rẽ phải và quay đầu, đều không vẽ riêng loại xe nên áp dụng cho các phương tiện.",
+  "sai": "Biển 3 có hình ô tô nên chỉ cấm ô tô."
+ },
+ "318": {
+  "vi": "Biển 1 cấm rẽ trái, biển 2 cấm rẽ trái và quay đầu, đều áp dụng cho các phương tiện.",
+  "sai": "Biển 3 có hình ô tô nên chỉ cấm ô tô."
+ },
+ "319": {
+  "vi": "Biển 1 chỉ có mũi tên quay đầu kèm hình ô tô: chỉ cấm ô tô quay đầu.",
+  "sai": "Biển 2 và 3 cấm thêm một hướng rẽ."
+ },
+ "320": {
+  "vi": "Biển 2 có mũi tên sang trái và mũi tên quay đầu kèm hình ô tô: cấm ô tô rẽ trái và quay đầu.",
+  "sai": "Biển 3 là cấm rẽ phải và quay đầu."
+ },
+ "321": {
+  "vi": "Biển 2 vẽ ô tô có chữ TAXI nên chỉ cấm taxi.",
+  "sai": "Biển 1 cấm ô tô nói chung, không riêng taxi."
+ },
+ "322": {
+  "vi": "Biển 2 hình vuông nền xanh là biển chỉ dẫn, không cấm rẽ trái; biển 1 cấm rẽ trái.",
+  "sai": ""
+ },
+ "323": {
+  "vi": "Biển 1 chỉ cấm rẽ trái, biển 2 là biển chỉ dẫn quay xe màu xanh: không biển nào cấm quay đầu.",
+  "sai": "Cấm rẽ trái ở biển 1 không kèm cấm quay đầu."
+ },
+ "324": {
+  "vi": "Biển 1 cấm rẽ trái nhưng không vẽ mũi tên quay đầu nên vẫn được quay đầu.",
+  "sai": "Biển 2 nền xanh là hướng phải rẽ trái."
+ },
+ "325": {
+  "vi": "Biển 2 tròn đỏ có vạch trắng nằm ngang là biển cấm đi ngược chiều.",
+  "sai": "Biển 1 viền đỏ nền trắng là đường cấm."
+ },
+ "326": {
+  "vi": "Biển 1 là đường cấm, biển 2 là cấm đi ngược chiều: cả hai đều không cho phương tiện đi vào.",
+  "sai": "Biển 3 nền xanh chỉ cấm đỗ, vẫn được đi vào."
+ },
+ "327": {
+  "vi": "Biển 1 cấm đỗ mọi ngày; biển 3 có hai vạch trắng là cấm đỗ ngày chẵn.",
+  "sai": "Một vạch ở biển 2 là ngày lẻ, hai vạch là ngày chẵn."
+ },
+ "328": {
+  "vi": "Biển 1 cấm đỗ mọi ngày; biển 2 có một vạch trắng là cấm đỗ ngày lẻ.",
+  "sai": "Biển 3 hai vạch cấm ngày chẵn."
+ },
+ "329": {
+  "vi": "Biển STOP hình bát giác đỏ buộc mọi xe dừng lại, kể cả xe ưu tiên.",
+  "sai": ""
+ },
+ "330": {
+  "vi": "Biển 1 tròn viền đỏ, nền trắng, không hình vẽ là biển đường cấm: cấm mọi loại xe, trừ xe ưu tiên.",
+  "sai": "Biển STOP chỉ buộc dừng lại, không cấm đi."
+ },
+ "331": {
+  "vi": "Biển 3 vẽ xe có bảng màu cam, ký hiệu của xe chở hàng nguy hiểm.",
+  "sai": "Biển 1 và 2 cấm xe tải, biển 2 kèm mức tải trọng."
+ },
+ "332": {
+  "vi": "Biển 1 vẽ xe lam, biển 2 vẽ xe ba bánh có động cơ; chỉ biển 3 vẽ xích lô. Vậy xích lô đi được ở biển 1 và 2.",
+  "sai": ""
+ },
+ "333": {
+  "vi": "Biển 3 chỉ vẽ xích lô đạp, không cấm xe có động cơ như xe lam, xích lô máy.",
+  "sai": "Biển 1 cấm xe lam, biển 2 cấm xe ba bánh có động cơ."
+ },
+ "334": {
+  "vi": "Hình xe ngựa chở hàng trong vòng đỏ gạch chéo: cấm xe súc vật kéo, gồm cả súc vật chở hàng hay chở khách.",
+  "sai": "Không chỉ riêng hàng hóa hoặc riêng hành khách."
+ },
+ "335": {
+  "vi": "Vòng đỏ nền đen ghi ĐÊM 70 kèm giờ 22:00 – 5:00 là tốc độ tối đa ban đêm 70 km/h.",
+  "sai": "Viền đỏ là giới hạn tối đa; tối thiểu dùng biển tròn nền xanh."
+ },
+ "336": {
+  "vi": "Các biển này giới hạn chiều cao và tải trọng để bảo vệ cầu, đường; xe vượt trị số thì không qua được, kể cả xe ưu tiên.",
+  "sai": ""
+ },
+ "337": {
+  "vi": "Biển 1 có hai tam giác đen ở trên và dưới số 3,5 m: hạn chế chiều cao.",
+  "sai": "Biển 2 và 3 ghi đơn vị tấn, là hạn chế tải trọng."
+ },
+ "338": {
+  "vi": "Số 7t kèm hình trục xe: chỉ xe có tải trọng trên mỗi trục từ 7 tấn trở xuống được qua.",
+  "sai": "Trục lớn hơn 7 tấn là bị cấm."
+ },
+ "339": {
+  "vi": "Biển 3 chỉ ghi 10t, không có hình trục: cấm xe có tải trọng toàn bộ trên 10 tấn.",
+  "sai": "Hạn chế tải trên trục là biển có hình trục xe."
+ },
+ "340": {
+  "vi": "Biển 1 vẽ xe kéo rơ moóc, biển 2 vẽ máy kéo; máy kéo kéo moóc vướng cả hai.",
+  "sai": ""
+ },
+ "341": {
+  "vi": "Biển 1 vẽ xe kéo theo rơ moóc nên ô tô tải không kéo moóc vẫn được vào.",
+  "sai": ""
+ },
+ "342": {
+  "vi": "Biển 1 chỉ cấm xe kéo moóc, biển 2 chỉ cấm máy kéo; biển 3 cấm ô tô nên có cả xe tải.",
+  "sai": ""
+ },
+ "343": {
+  "vi": "Biển 2 vẽ máy kéo; biển 3 cấm ô tô tải, hiệu lực cũng gồm máy kéo.",
+  "sai": "Biển 1 cấm xe kéo rơ moóc."
+ },
+ "344": {
+  "vi": "Biển cấm ô tô và mô tô kèm mũi tên hai chiều: cấm đi về trái và phải, gồm cả mô tô ba bánh chở hàng.",
+  "sai": ""
+ },
+ "345": {
+  "vi": "Biển vẽ cả ô tô và mô tô nên có hiệu lực với mô tô hai bánh và ba bánh chở hàng.",
+  "sai": ""
+ },
+ "346": {
+  "vi": "Ô tô và mô tô trong vòng đỏ gạch chéo, biển phụ mũi tên sang hai bên: cấm các xe này đi về trái và phải.",
+  "sai": "Biển không cấm đi thẳng."
+ },
+ "347": {
+  "vi": "Biển phụ có hai mũi tên hướng lên kẹp số 500m chỉ chiều dài đoạn đường bị cấm bóp còi tính từ chỗ đặt biển.",
+  "sai": "Khoảng cách đến nơi cấm thì không có mũi tên kẹp số."
+ },
+ "348": {
+  "vi": "Trong đoạn 500 m từ nơi đặt biển, lệnh cấm còi vẫn còn hiệu lực.",
+  "sai": ""
+ },
+ "349": {
+  "vi": "Biển đường cấm kèm biển phụ chỉ cấm loại xe được vẽ; biển 1 vẽ ô tô, biển 3 vẽ xe tải nên mô tô vào được.",
+  "sai": ""
+ },
+ "350": {
+  "vi": "Biển 2 có biển phụ vẽ mô tô nên mô tô hai bánh bị cấm.",
+  "sai": ""
+ },
+ "351": {
+  "vi": "Biển phụ dưới biển đường cấm cho biết loại xe bị cấm, nên chỉ các xe vẽ ở biển phụ không được vào.",
+  "sai": "Đừng hiểu biển phụ là loại xe được miễn."
+ },
+ "352": {
+  "vi": "Biển 1 có biển phụ 800m kẹp giữa hai mũi tên: chiều dài đoạn đường phải giữ cự ly.",
+  "sai": "Biển 2 chỉ ghi 200m là khoảng cách tới nơi áp dụng."
+ },
+ "353": {
+  "vi": "Biển 2 có biển phụ ghi 200m không mũi tên: khoảng cách từ biển đến nơi phải giữ cự ly.",
+  "sai": "Hai mũi tên ở biển 1 là chiều dài đoạn đường."
+ },
+ "354": {
+  "vi": "Vòng nền xanh có dấu chéo đỏ là cấm dừng và đỗ; mũi tên phụ chỉ sang phải cho biết cấm về phía bên phải.",
+  "sai": "Một gạch chéo mới là chỉ cấm đỗ."
+ },
+ "355": {
+  "vi": "Dấu chéo đỏ cấm cả dừng lẫn đỗ, mũi tên chỉ hướng bên phải.",
+  "sai": ""
+ },
+ "356": {
+  "vi": "Biển ghi 14 m dưới xe kéo moóc: cấm xe có chiều dài toàn bộ, kể cả hàng, lớn hơn trị số này; sơ mi rơ moóc cũng vậy.",
+  "sai": ""
+ },
+ "357": {
+  "vi": "Biển này còn cấm xe có hàng thò ra cả trước và sau, mỗi đầu quá 10% thân xe, dù tổng chiều dài dưới 14 m.",
+  "sai": "Tổng chiều dài đạt yêu cầu vẫn chưa đủ."
+ },
+ "358": {
+  "vi": "Hình xe nhiều cửa sổ trong vòng đỏ gạch chéo là xe khách: cấm ô tô khách.",
+  "sai": ""
+ },
+ "359": {
+  "vi": "Hai tam giác đen ở hai bên số 3,2 m: hạn chế chiều ngang của xe và hàng.",
+  "sai": "Tam giác ở trên và dưới mới là hạn chế chiều cao."
+ },
+ "360": {
+  "vi": "Biển 1 ghi chữ ĐÊM và khung giờ 22:00 – 5:00 nên là tốc độ tối đa ban đêm.",
+  "sai": "Biển 2 là tốc độ tối đa áp dụng chung."
+ },
+ "361": {
+  "vi": "Biển 1 nền xanh vẽ dãy nhà, không gạch chéo: bắt đầu khu đông dân cư.",
+  "sai": "Biển 2 gạch đỏ là hết khu đông dân cư."
+ },
+ "362": {
+  "vi": "Biển 2 tròn viền đỏ ghi 50 là tốc độ tối đa cho phép.",
+  "sai": "Biển tròn xanh ghi 60 là tốc độ tối thiểu."
+ },
+ "363": {
+  "vi": "Biển 2 nền xanh lá vẽ đường cao tốc có gạch đỏ: kết thúc đường cao tốc.",
+  "sai": "Biển 3 là hết đường dành riêng cho ô tô."
+ },
+ "364": {
+  "vi": "Số 50 trong vòng tròn viền đỏ, nền trắng là tốc độ tối đa cho phép.",
+  "sai": ""
+ },
+ "365": {
+  "vi": "Biển 2 nền xanh lá ghi tốc độ riêng cho từng làn kèm mũi tên chỉ xuống.",
+  "sai": "Biển 1 tam giác vàng chỉ là cảnh báo sắp tới đường cao tốc."
+ },
+ "366": {
+  "vi": "Biển tròn nền xanh, số trắng 60 là tốc độ tối thiểu cho phép.",
+  "sai": "Viền đỏ nền trắng mới là tốc độ tối đa."
+ },
+ "367": {
+  "vi": "Biển 1 tam giác vàng vẽ người đi trên vạch kẻ: cảnh báo đường người đi bộ sang ngang, lái xe phải nhường.",
+  "sai": "Biển 3 nền xanh là đường dành cho người đi bộ."
+ },
+ "368": {
+  "vi": "Biển 3 tròn nền xanh vẽ người là biển bắt buộc: đường dành riêng cho người đi bộ.",
+  "sai": "Biển 2 viền đỏ gạch chéo là cấm người đi bộ."
+ },
+ "369": {
+  "vi": "Biển 1 tròn nền xanh vẽ xe đạp và xe ngựa: đường dành cho xe thô sơ.",
+  "sai": "Biển 3 chỉ cảnh báo có người đi xe đạp cắt ngang."
+ },
+ "370": {
+  "vi": "Cả ba biển đều báo chỗ giao nhau phía trước: với đường sắt, với đường ưu tiên và nơi có đèn tín hiệu.",
+  "sai": ""
+ },
+ "371": {
+  "vi": "Biển 1 vẽ hàng rào: giao nhau với đường sắt có rào chắn.",
+  "sai": ""
+ },
+ "372": {
+  "vi": "Biển 3 vẽ cột đèn đỏ, vàng, xanh: nơi giao nhau có đèn tín hiệu.",
+  "sai": ""
+ },
+ "373": {
+  "vi": "Biển 1 hàng rào là đường sắt có rào chắn, biển 3 chữ X viền đỏ đặt tại chỗ giao với đường sắt.",
+  "sai": "Biển 2 hai mũi tên ngang là giao với đường hai chiều."
+ },
+ "374": {
+  "vi": "Biển 2 vẽ đầu máy xe lửa và biển 3 chữ X đều báo giao với đường sắt không có rào chắn.",
+  "sai": "Biển 1 vẽ hàng rào là có rào chắn."
+ },
+ "375": {
+  "vi": "Biển 1 vẽ đầu máy xe lửa: sắp đến chỗ đường bộ giao với đường sắt.",
+  "sai": "Biển 3 vẽ toa xe có cần điện, không phải tàu hỏa."
+ },
+ "376": {
+  "vi": "Biển 2 vẽ khối đen có lỗ cửa hình vòm: cửa chui.",
+  "sai": "Biển 3 là đường hầm, biển 1 là cầu vồng."
+ },
+ "377": {
+  "vi": "Chữ X viền đỏ đặt ngay nơi đường sắt giao vuông góc với đường bộ, không có rào chắn.",
+  "sai": "Loại cắm báo trước là biển có vạch đỏ xiên."
+ },
+ "378": {
+  "vi": "Biển 1 và 2 hình chữ X, đặt ở nơi đường sắt giao vuông góc với đường bộ.",
+  "sai": "Biển 3 vạch xiên là biển báo trước."
+ },
+ "379": {
+  "vi": "Cột biển trắng có ba, hai, một vạch đỏ xiên đặt lần lượt trước chỗ giao với đường sắt để báo trước, giúp người lái ước lượng còn xa hay gần.",
+  "sai": "Đây là biển báo trước, chưa phải nơi giao nhau."
+ },
+ "380": {
+  "vi": "Biển 3 hình thoi vàng có vạch đen gạch chéo: hết đoạn đường ưu tiên.",
+  "sai": ""
+ },
+ "381": {
+  "vi": "Biển 1 có nét dọc to cắt đường ngang nhỏ, biển 3 hình thoi vàng: cả hai cho xe trên đường này quyền ưu tiên.",
+  "sai": "Biển 2 tam giác ngược là phải nhường đường."
+ },
+ "382": {
+  "vi": "Biển 1 vẽ đường dọc to cắt đường ngang nhỏ: bạn đang ở đường ưu tiên, sắp giao đường không ưu tiên.",
+  "sai": ""
+ },
+ "383": {
+  "vi": "Biển 2 tam giác ngược là giao nhau với đường ưu tiên, bạn phải nhường đường.",
+  "sai": "Biển 1 báo đường bạn đang đi mới là đường ưu tiên."
+ },
+ "384": {
+  "vi": "Biển 1 hai vạch cùng bó vào giữa, biển 2 một bên bó vào: đều là đường bị thu hẹp.",
+  "sai": "Biển 3 là chỗ ngoặt nguy hiểm."
+ },
+ "385": {
+  "vi": "Biển 2 và 3 báo đường hẹp đi một bên, nên bên bị hẹp phải nhường xe ngược chiều.",
+  "sai": "Biển 1 là báo đường đôi, không phải đường hẹp."
+ },
+ "386": {
+  "vi": "Biển 3 tam giác ngược viền đỏ nền vàng: giao nhau với đường ưu tiên.",
+  "sai": "Biển 2 là giao với đường không ưu tiên."
+ },
+ "387": {
+  "vi": "Biển 1 vẽ hai nét bằng nhau cắt nhau: các đường giao nhau cùng cấp.",
+  "sai": "Biển 2 có một nét to hơn là có đường ưu tiên."
+ },
+ "388": {
+  "vi": "Biển 2 có nét chính to, nét ngang nhỏ: giao với đường không ưu tiên.",
+  "sai": ""
+ },
+ "389": {
+  "vi": "Biển 1 tam giác vàng có hai mũi tên lên xuống: đường hai chiều.",
+  "sai": ""
+ },
+ "390": {
+  "vi": "Biển 2 tròn viền đỏ, mũi tên phía mình màu đỏ: phải nhường xe đi ngược chiều qua đường hẹp.",
+  "sai": "Biển 3 nền xanh là bạn được ưu tiên."
+ },
+ "391": {
+  "vi": "Biển 3 nền xanh, mũi tên trắng phía mình, mũi tên đỏ ngược chiều: bạn được ưu tiên qua đường hẹp.",
+  "sai": "Biển 2 viền đỏ thì ngược lại, bạn phải nhường."
+ },
+ "392": {
+  "vi": "Biển 2 có dải phân cách ở đầu phía trên hai mũi tên đi tách ra: bắt đầu đường đôi.",
+  "sai": "Biển 3 có dải phân cách ở dưới là hết đường đôi."
+ },
+ "393": {
+  "vi": "Biển 3 vẽ dải phân cách giữa hai chiều xe nằm phía trên: đường đôi.",
+  "sai": "Biển 1 không có dải phân cách, chỉ là đường hai chiều."
+ },
+ "394": {
+  "vi": "Biển 3 vẽ dải phân cách nằm phía dưới hai mũi tên: đường đôi sắp kết thúc.",
+  "sai": "Dải phân cách ở trên là bắt đầu đường đôi."
+ },
+ "395": {
+  "vi": "Biển 1 có hai mũi tên nằm ngang: phía trước giao với đường hai chiều.",
+  "sai": ""
+ },
+ "396": {
+  "vi": "Biển 2 có hai mũi tên dọc ngược nhau: đường bạn đang đi là đường hai chiều.",
+  "sai": ""
+ },
+ "397": {
+  "vi": "Mũi tên nằm ngang ở biển 2 cho biết đường cắt ngang phía trước là đường hai chiều.",
+  "sai": "Mũi tên dọc ở biển 1 là chính đường đang đi hai chiều."
+ },
+ "398": {
+  "vi": "Biển 2 và 3 vẽ vật cản ngay trước mũi tên đi tới, kèm lối đi vòng qua: chú ý chướng ngại vật.",
+  "sai": "Biển 1 là kết thúc đường đôi."
+ },
+ "399": {
+  "vi": "Biển 2 nền xanh vẽ nhánh rẽ vào khu ô đỏ trắng kèm khoảng cách 2 km: làn cứu nạn.",
+  "sai": "Biển 1 là chỉ dẫn đường đi vòng."
+ },
+ "400": {
+  "vi": "Biển 2 vẽ miệng hầm có đường chạy vào bên trong: đường hầm.",
+  "sai": "Biển 1 là cửa chui, biển 3 là cầu vồng."
+ },
+ "401": {
+  "vi": "Biển 2 vẽ hai thành cầu bó thắt ở giữa: cầu hẹp.",
+  "sai": ""
+ },
+ "402": {
+  "vi": "Biển 3 vẽ nhịp cầu nâng lên trên mặt nước: cầu quay, cầu cất.",
+  "sai": ""
+ },
+ "403": {
+  "vi": "Biển 1 vẽ xe nhìn ngang đang lao khỏi mép vực xuống nước: kè, vực sâu ở phía trước.",
+  "sai": "Biển 2 và 3 vẽ xe nhìn từ phía đuôi, vực nằm bên đường."
+ },
+ "404": {
+  "vi": "Biển 3 có nước ở bên trái, nền đất bên phải, xe nghiêng về trái: vực sâu bên trái đường.",
+  "sai": "Biển 2 là vực bên phải."
+ },
+ "405": {
+  "vi": "Biển 2 có nước ở bên phải, xe nghiêng về phải: vực sâu bên phải đường.",
+  "sai": "Biển 3 là vực bên trái."
+ },
+ "406": {
+  "vi": "Biển 2 vẽ xe với hai vệt bánh ngoằn ngoèo phía sau: đường trơn.",
+  "sai": "Biển 1 là nguy cơ lật xe."
+ },
+ "407": {
+  "vi": "Biển 2 vẽ bánh xe sụp khỏi mép đường thấp, không có nước: lề đường nguy hiểm.",
+  "sai": "Biển 1 có nước là kè, vực sâu."
+ },
+ "408": {
+  "vi": "Biển 1 vẽ người cầm xẻng bên đống đất: phía trước đang thi công.",
+  "sai": "Biển 2 là đá lở, biển 3 là sỏi đá văng."
+ },
+ "409": {
+  "vi": "Biển 2 vẽ hai xe va nhau kèm dấu chấm than: đoạn đường hay xảy ra tai nạn.",
+  "sai": "Biển 1 là hay ùn tắc."
+ },
+ "410": {
+  "vi": "Biển 2 vẽ nhiều ô tô nối đuôi nhau: đoạn đường hay ùn tắc.",
+  "sai": "Biển 3 là hay xảy ra tai nạn."
+ },
+ "411": {
+  "vi": "Biển 2 vẽ hai trẻ em đang chạy: đề phòng trẻ em bất ngờ xuất hiện.",
+  "sai": "Biển 1 là người đi bộ sang ngang."
+ },
+ "412": {
+  "vi": "Biển 2 hình chữ nhật nền xanh vẽ người đi bộ là biển chỉ dẫn nơi bắt đầu đường đi bộ.",
+  "sai": "Biển tam giác vàng chỉ để cảnh báo."
+ },
+ "413": {
+  "vi": "Biển 2 vẽ trẻ em chạy trong tam giác vàng: thường có trẻ em đi ngang qua.",
+  "sai": "Biển 1 là người đi bộ nói chung."
+ },
+ "414": {
+  "vi": "Biển 1 vẽ ống gió bay ngang: đoạn đường có gió ngang thổi mạnh.",
+  "sai": "Biển 2 là nguy cơ lật xe ở chỗ ngoặt, không phải do gió."
+ },
+ "415": {
+  "vi": "Biển 1 có mặt dốc đen cao bên trái, thấp dần sang phải kèm số phần trăm: dốc xuống.",
+  "sai": "Đọc hình từ trái sang phải."
+ },
+ "416": {
+  "vi": "Biển 2 có mặt dốc đen cao dần từ trái sang phải: dốc lên nguy hiểm.",
+  "sai": "Biển 1 thấp dần là dốc xuống."
+ },
+ "417": {
+  "vi": "Xe tải nghiêng kèm mũi tên cong sang trái: đường cong vòng sang trái, xe dễ lật về bên phải.",
+  "sai": "Lực văng đẩy xe ra phía ngoài khúc cua."
+ },
+ "418": {
+  "vi": "Hình ô tô đứng trên thuyền giữa sóng nước báo sắp đến bến phà.",
+  "sai": ""
+ },
+ "419": {
+  "vi": "Hình hai mô nhấp nhô liền nhau: đường có ổ gà, lồi lõm.",
+  "sai": "Một mô duy nhất là gồ giảm tốc."
+ },
+ "420": {
+  "vi": "Hình một mô nổi giữa mặt đường báo phía trước có gồ giảm tốc.",
+  "sai": "Hai mô liền nhau mới là đường lồi lõm."
+ },
+ "421": {
+  "vi": "Dấu chấm than trên các đường lượn sóng báo nền đường yếu, đang theo dõi lún, không nên chạy nhanh.",
+  "sai": "Đây không phải đá lở hay sỏi văng."
+ },
+ "422": {
+  "vi": "Hình vách núi có đá rơi xuống đường báo đất đá có thể sụt lở từ ta luy dương.",
+  "sai": ""
+ },
+ "423": {
+  "vi": "Hình bánh xe làm sỏi đá bắn ra sau: mặt đường rời rạc, đá văng gây nguy hiểm.",
+  "sai": "Đá rơi từ vách núi là biển khác."
+ },
+ "424": {
+  "vi": "Tam giác vàng vẽ con bò báo có gia súc qua đường: đi chậm, quan sát, dừng lại khi gặp.",
+  "sai": "Không bấm còi to để đuổi gia súc."
+ },
+ "425": {
+  "vi": "Hình tia sét dưới đầu dây điện báo có đường dây điện cắt ngang phía trên.",
+  "sai": "Không phải khu vực hay có sét."
+ },
+ "426": {
+  "vi": "Biển 2 chia làn theo loại xe và ghi tốc độ tối đa cho từng làn.",
+  "sai": "Biển 1 chỉ ghi tốc độ từng làn, không quy định loại xe."
+ },
+ "427": {
+  "vi": "Cả hai biển đều có số trong vòng đỏ cho từng làn, tức tốc độ tối đa của mỗi làn.",
+  "sai": ""
+ },
+ "428": {
+  "vi": "Biển 1 nền xanh vẽ ô tô, không gạch: đường dành cho ô tô.",
+  "sai": "Biển 2 gạch đỏ là hết đường đó."
+ },
+ "429": {
+  "vi": "Biển 2 vẽ ô tô trên nền xanh có vạch đỏ chéo: hết đoạn đường dành cho ô tô.",
+  "sai": ""
+ },
+ "430": {
+  "vi": "Biển 1 nền xanh vẽ ô tô và mô tô không gạch chéo: đường chỉ dành cho hai loại xe này.",
+  "sai": "Biển 2 có gạch đỏ là đã hết đoạn đường đó."
+ },
+ "431": {
+  "vi": "Biển chia ba làn bằng nét đứt, mỗi làn một kiểu mũi tên: cho biết số làn và hướng đi của từng làn.",
+  "sai": "Không chỉ là một hướng đi phải theo chung."
+ },
+ "433": {
+  "vi": "Biển 1 hình tròn nền xanh là biển hiệu lệnh: phải đi thẳng.",
+  "sai": "Biển 2 hình chữ nhật là đường một chiều."
+ },
+ "434": {
+  "vi": "Biển 2 hình vuông nền xanh, mũi tên to là biển chỉ dẫn đường một chiều.",
+  "sai": "Biển 1 hình tròn là hướng đi thẳng phải theo."
+ },
+ "435": {
+  "vi": "Biển 1 ghi số 50 mờ có các vạch chéo: hết giới hạn tốc độ tối đa 50.",
+  "sai": "Biển 3 nền xanh đặc là hết tốc độ tối thiểu."
+ },
+ "436": {
+  "vi": "Biển 1 báo hết tốc độ tối đa, biển 2 báo hết tất cả lệnh cấm, nên cả hai đều chấm dứt hiệu lực.",
+  "sai": "Biển 3 chỉ hết tốc độ tối thiểu."
+ },
+ "437": {
+  "vi": "Biển 3 nền xanh đặc ghi 60 có vạch đỏ chéo: hết tốc độ tối thiểu.",
+  "sai": ""
+ },
+ "438": {
+  "vi": "Biển 3 báo hết cấm vượt, biển 2 báo hết mọi lệnh cấm nên cũng hết cấm vượt.",
+  "sai": "Biển 1 chỉ hết giới hạn tốc độ."
+ },
+ "439": {
+  "vi": "Biển 2 tròn viền xanh chỉ có các vạch chéo, không kèm số hay hình: hết mọi lệnh cấm.",
+  "sai": "Biển 1 chỉ hết giới hạn tốc độ tối đa."
+ },
+ "440": {
+  "vi": "Biển 3 cho đi thẳng và rẽ trái; được rẽ trái thì cũng được quay đầu.",
+  "sai": "Câu này nên học thuộc: bộ đề chỉ tính biển 3, dù biển 1 và 2 cũng có hướng rẽ trái."
+ },
+ "441": {
+  "vi": "Biển 1 chỉ có mũi tên rẽ trái nên không được rẽ phải.",
+  "sai": "Biển 2 và 3 đều có mũi tên sang phải."
+ },
+ "442": {
+  "vi": "Biển 1 chỉ cho rẽ trái, biển 2 chỉ cho rẽ trái hoặc phải: đều không có mũi tên đi thẳng.",
+  "sai": "Biển 3 vẫn cho đi thẳng."
+ },
+ "443": {
+  "vi": "Hai biển nền xanh đều có mũi tên quay ngược xuống, chỉ dẫn được phép quay đầu.",
+  "sai": ""
+ },
+ "444": {
+  "vi": "Biển 3 nền xanh đậm ghi AH112 là ký hiệu đường đối ngoại.",
+  "sai": "Biển 1 và 2 là biển khu vực cấm đỗ."
+ },
+ "445": {
+  "vi": "Biển 1 có chữ ZONE, hình cấm đỗ kèm khung giờ 6:00 – 18:00 và các vạch gạch chéo: hết cấm đỗ theo giờ trong khu vực.",
+  "sai": "Vạch chéo nghĩa là hết hiệu lực."
+ },
+ "446": {
+  "vi": "Biển 3 ghi ZONE kèm số 50 trong vòng đỏ: hạn chế tốc độ tối đa trong khu vực.",
+  "sai": ""
+ },
+ "447": {
+  "vi": "Biển 2 có một làn riêng vẽ xe buýt chạy ngược chiều trên đường phía trước.",
+  "sai": "Biển 3 là chỗ rẽ ra đường có làn đó."
+ },
+ "448": {
+  "vi": "Biển 3 có mũi tên nằm ngang kèm xe buýt: rẽ ra đường có làn dành cho ô tô khách.",
+  "sai": "Biển 2 mũi tên dọc là đường phía trước."
+ },
+ "449": {
+  "vi": "Biển 1 và 2 vẽ đường chính chạy dọc, có nhánh cụt bịt đỏ ở một bên: báo trước lối rẽ vào đường cụt.",
+  "sai": "Biển 3 là đường cụt ngay phía trước."
+ },
+ "450": {
+  "vi": "Biển 1 vẽ người đang bước lên bậc thang: đi lên cầu vượt.",
+  "sai": "Người bước xuống là dùng hầm chui."
+ },
+ "451": {
+  "vi": "Biển 2 vẽ người đang bước xuống bậc thang: đi xuống hầm chui.",
+  "sai": "Hãy nhìn hướng người đi, không chỉ độ dốc bậc thang."
+ },
+ "452": {
+  "vi": "Biển 2 nền xanh vẽ người ngồi xe lăn: nơi đỗ xe dành cho người khuyết tật.",
+  "sai": ""
+ },
+ "453": {
+  "vi": "Hình bánh xe một bên nằm trên bậc hè: đỗ xe để từ nửa thân trở lên trên hè phố.",
+  "sai": "Không đỗ hoàn toàn trên hè."
+ },
+ "454": {
+  "vi": "Biển ghi CSGT, POLICE báo khu vực có trạm cảnh sát giao thông: giảm tốc độ đến mức an toàn và không vượt.",
+  "sai": "Biển không yêu cầu mọi xe phải dừng."
+ },
+ "455": {
+  "vi": "Biển tròn nền xanh có ba mũi tên xoay vòng là hiệu lệnh: bắt buộc đi vòng theo đảo theo hướng mũi tên.",
+  "sai": ""
+ },
+ "456": {
+  "vi": "Biển 2 ghi ĐỊA PHẬN HÀ NAM kèm lý trình: chỉ địa giới hành chính.",
+  "sai": "Biển 1 chỉ hướng đi, biển 3 chỉ địa danh du lịch."
+ },
+ "457": {
+  "vi": "Biển 1 và 3 nền xanh vẽ sơ đồ nhánh rẽ vòng kèm tên đường: cầu vượt liên thông.",
+  "sai": "Biển 2 hình tròn là hướng đi trên cầu vượt."
+ },
+ "458": {
+  "vi": "Biển 1 vẽ sơ đồ nút giao có nhánh vòng và tên các hướng đến: báo cầu vượt liên thông.",
+  "sai": "Đây không phải biển tròn bắt buộc hướng đi."
+ },
+ "459": {
+  "vi": "Biển 1 và 2 tròn xanh vẽ đường chui cắt nhau khác mức kèm nhánh chuyển hướng: tuyến đường cầu vượt cắt qua.",
+  "sai": "Biển 3 là cầu vồng."
+ },
+ "460": {
+  "vi": "Biển nền xanh vẽ nhánh rẽ vào khu ô đỏ trắng, ghi 300 m: khoảng cách đến làn cứu nạn.",
+  "sai": "Không phải đường cụt."
+ },
+ "461": {
+  "vi": "Biển chia làn theo loại xe, đến gần nơi giao nhau được chuyển làn để đi theo hành trình mong muốn.",
+  "sai": ""
+ },
+ "462": {
+  "vi": "Biển vẽ ô tô nhìn từ phía trước là đường dành cho ô tô, gồm cả xe tải và xe khách.",
+  "sai": "Hình xe nhìn ngang mới chỉ dành cho ô tô con."
+ },
+ "463": {
+  "vi": "Biển vẽ ô tô con nhìn ngang: đường dành cho ô tô con, xe tải và xe khách không được vào.",
+  "sai": "Khác với biển vẽ xe nhìn từ phía trước."
+ },
+ "464": {
+  "vi": "Biển 2 nền xanh lá ghi tên cao tốc, ký hiệu cao tốc bị gạch và chữ KẾT THÚC.",
+  "sai": "Biển 3 là hết đường dành cho ô tô."
+ },
+ "465": {
+  "vi": "Biển ghi NHẬP LÀN kèm 250 m: vị trí nhập làn còn cách 250 m.",
+  "sai": "250 m không phải khoảng cách tới trạm thu phí."
+ },
+ "466": {
+  "vi": "Cả hai biển đều vẽ một làn nhập vào và ghi NHẬP LÀN; biển 2 thêm khoảng cách.",
+  "sai": ""
+ },
+ "467": {
+  "vi": "Biển có tên, ký hiệu cao tốc và tốc độ tối đa 100, tối thiểu 60; đồng thời báo bắt đầu đường cao tốc.",
+  "sai": ""
+ },
+ "468": {
+  "vi": "Bốn biểu tượng lần lượt là cột xăng, thìa dĩa, chữ i và búa: xăng dầu, ăn uống, thông tin, sửa chữa xe.",
+  "sai": "Chữ i là thông tin, không phải cấp cứu hay nhà nghỉ."
+ },
+ "469": {
+  "vi": "Biển ghi TRẠM KTTT, WEIGH STATION, 750 m: còn 750 m nữa tới trạm kiểm tra tải trọng.",
+  "sai": ""
+ },
+ "470": {
+  "vi": "Biển 1 có sọc chéo dốc xuống về bên trái: đi sang bên trái để tránh chướng ngại vật.",
+  "sai": "Sọc dốc xuống phía nào thì đi phía đó."
+ },
+ "471": {
+  "vi": "Biển 3 có sọc chéo dốc xuống về bên phải: đi sang bên phải để tránh chướng ngại vật.",
+  "sai": ""
+ },
+ "472": {
+  "vi": "Biển 2 có sọc hình mũi nhọn dốc xuống cả hai bên: đi bên trái hay phải đều được.",
+  "sai": ""
+ },
+ "473": {
+  "vi": "Biển 1 và 3 có mũi nhọn lớn chỉ sang một bên, báo đổi hướng khi sắp vào đường cong.",
+  "sai": "Biển 2 sọc chữ V là tránh chướng ngại vật."
+ },
+ "474": {
+  "vi": "Biển 2 sọc chữ V ngược tỏa xuống hai bên: được đi cả hai hướng.",
+  "sai": "Biển 1 mũi nhọn chỉ đi về một phía."
+ },
+ "475": {
+  "vi": "Biển vàng vẽ một mũi nhọn đen lớn chỉ sang bên là biển chỉ hướng rẽ, nhắc đổi hướng khi sắp vào đường cong gắt.",
+  "sai": "Biển cảnh báo chướng ngại vật có sọc chéo vàng đen."
+ },
+ "476": {
+  "vi": "Vạch 3 có mũi tên thẳng và nhánh rẽ sang phải, nên chỉ được đi thẳng hoặc rẽ phải.",
+  "sai": "Vạch 2 là đi thẳng và rẽ trái."
+ },
+ "477": {
+  "vi": "Vạch 1 và 2 màu trắng chia các làn cùng chiều.",
+  "sai": "Vạch màu vàng ở hình 3 chia hai chiều ngược nhau."
+ },
+ "478": {
+  "vi": "Vạch 2 màu vàng nét liền chia hai chiều xe chạy, không được lấn hay đè lên.",
+  "sai": "Vạch trắng liền chỉ chia làn cùng chiều."
+ },
+ "479": {
+  "vi": "Vạch 1 và 3 màu vàng là vạch tim đường, chia hai chiều xe chạy.",
+  "sai": "Vạch 2 màu trắng chia làn cùng chiều."
+ },
+ "480": {
+  "vi": "Cả ba vạch đều màu vàng nên dùng để phân chia hai chiều xe chạy ngược nhau.",
+  "sai": ""
+ },
+ "481": {
+  "vi": "Hai vạch đều màu trắng nên chia các làn xe chạy cùng chiều.",
+  "sai": "Vạch chia hai chiều ngược nhau có màu vàng."
+ },
+ "482": {
+  "vi": "Vạch 1 và 3 là vạch nét đứt nên xe được đè qua khi cần chuyển làn.",
+  "sai": "Vạch 2 nét liền thì không được đè."
+ },
+ "483": {
+  "vi": "Các cặp mũi nhọn lặp lại đều nhau, có ghi khoảng cách, giúp người lái giữ khoảng cách với xe trước.",
+  "sai": "Đây không phải mũi tên bắt buộc hướng đi."
+ },
+ "484": {
+  "vi": "Vạch hình thoi đặt trước vạch người đi bộ để báo sắp đến chỗ qua đường.",
+  "sai": ""
+ },
+ "485": {
+  "vi": "Vạch vàng hình zíc zắc đánh dấu vị trí dừng đỗ của xe vận tải hành khách công cộng.",
+  "sai": ""
+ },
+ "486": {
+  "vi": "Tín hiệu treo riêng cho từng làn; chỉ xe con rẽ phải đúng mũi tên được phép của làn mình, xe khách và xe tải đi sai tín hiệu làn.",
+  "sai": "Nhìn tín hiệu đúng làn xe đang đứng."
+ },
+ "487": {
+  "vi": "Xe tải và mô tô ở đường ưu tiên đi trước, xe tải đi thẳng trước mô tô rẽ trái. Sau đó xe khách đi thẳng, cuối cùng xe con rẽ trái.",
+  "sai": ""
+ },
+ "488": {
+  "vi": "Xe công an làm nhiệm vụ đi trước. Tiếp theo xe con ở đường ưu tiên, rồi xe tải đi thẳng, cuối cùng xe khách rẽ trái.",
+  "sai": ""
+ },
+ "489": {
+  "vi": "Xe công an làm nhiệm vụ đi trước, rồi xe tải ở đường ưu tiên. Hai xe phải nhường còn lại: xe khách đi thẳng trước, xe con rẽ trái sau.",
+  "sai": ""
+ },
+ "490": {
+  "vi": "Không có biển nên xét bên phải. Mô tô bên phải trống đi trước; xe con hết vướng mô tô đi tiếp; xe tải có xe con bên phải nên đi cuối.",
+  "sai": ""
+ },
+ "491": {
+  "vi": "Ở vòng xuyến phải nhường xe đến từ bên trái; xe tải đang trong vòng, ở bên trái xe con, nên xe con nhường.",
+  "sai": ""
+ },
+ "492": {
+  "vi": "Phía mô tô có biển STOP nên mô tô phải dừng nhường, xe con được đi trước.",
+  "sai": ""
+ },
+ "493": {
+  "vi": "Xe con A đã vào giao lộ nên đi trước, tiếp theo xe cứu thương làm nhiệm vụ, cuối cùng xe con B.",
+  "sai": "Xe ưu tiên không vượt quyền xe đã ở trong giao lộ."
+ },
+ "494": {
+  "vi": "Trong các xe ưu tiên, xe chữa cháy đi trước xe cứu thương; xe con thường đi sau cùng.",
+  "sai": ""
+ },
+ "495": {
+  "vi": "Xe cứu thương đang làm nhiệm vụ là xe ưu tiên, được đi trước dù mô tô đang ở đường ưu tiên.",
+  "sai": "Biển đường ưu tiên không thắng được xe ưu tiên."
+ },
+ "496": {
+  "vi": "Xe con ở đường ưu tiên đi trước. Xe khách và xe tải đều phải nhường; xe khách rẽ trái nên nhường xe tải rẽ phải.",
+  "sai": ""
+ },
+ "497": {
+  "vi": "Cả hai xe đều gặp biển nhường đường; xe tải ở bên phải xe con nên xe con phải nhường.",
+  "sai": ""
+ },
+ "498": {
+  "vi": "Cả hai đều là xe ưu tiên, nhưng xe chữa cháy đứng trên xe công an trong thứ tự ưu tiên.",
+  "sai": ""
+ },
+ "499": {
+  "vi": "Đèn phía xe con, xe khách đang xanh nên hai xe được đi; đèn phía mô tô đỏ nên mô tô phải dừng.",
+  "sai": ""
+ },
+ "500": {
+  "vi": "Mỗi làn có đèn mũi tên riêng: làn xe con và xe tải đang xanh, làn xe khách và mô tô đang đỏ.",
+  "sai": ""
+ },
+ "501": {
+  "vi": "Cả hai đều là xe ưu tiên, nhưng xe quân sự làm nhiệm vụ khẩn cấp đứng trước xe công an.",
+  "sai": ""
+ },
+ "502": {
+  "vi": "Đèn chính đỏ, chỉ có mũi tên xanh phụ chỉ sang phải nên xe tải chỉ được đi hướng 1.",
+  "sai": "Các hướng thẳng, trái, quay đầu đều phải chờ."
+ },
+ "503": {
+  "vi": "Đèn theo làn: chỉ xe con rẽ phải đúng mũi tên được đi của làn mình; xe khách, xe tải, mô tô đi sai tín hiệu làn.",
+  "sai": ""
+ },
+ "504": {
+  "vi": "Hình không có biển đi theo vòng xuyến nên nhường xe bên phải: mô tô trống bên phải đi trước, rồi xe tải, xe khách, xe con.",
+  "sai": "Có biển vòng xuyến mới nhường bên trái."
+ },
+ "505": {
+  "vi": "Biển cấm dừng và đỗ có biển phụ vẽ xe tải nên chỉ xe tải vi phạm.",
+  "sai": "Biển phụ không áp dụng cho xe con, mô tô."
+ },
+ "506": {
+  "vi": "Xe con B ở đường ưu tiên (biển tam giác vàng) nên đi trước; xe con A và xe tải phải nhường.",
+  "sai": ""
+ },
+ "507": {
+  "vi": "Hai biển chỉ cấm ô tô và cấm mô tô, không cấm xe gắn máy, nên đi được cả ba hướng.",
+  "sai": "Xe gắn máy không phải mô tô."
+ },
+ "508": {
+  "vi": "Biển cấm dừng đỗ có biển phụ mũi tên hai chiều nên hiệu lực cả trước và sau biển: xe tải và mô tô đều vi phạm.",
+  "sai": ""
+ },
+ "509": {
+  "vi": "Xe con và mô tô đỗ ngay trên vạch người đi bộ; xe tải đỗ ngược chiều lưu thông bên đường đó.",
+  "sai": ""
+ },
+ "510": {
+  "vi": "Xe tải không được kéo theo mô tô ba bánh bằng dây; hình còn có biển cấm xe kéo theo xe khác.",
+  "sai": ""
+ },
+ "511": {
+  "vi": "Chỉ hướng 1 có biển cấm ô tô đặt ở lối ra nên xe con không đi được hướng đó.",
+  "sai": "Các lối ra còn lại không có biển cấm."
+ },
+ "512": {
+  "vi": "Biển cấm rẽ trái chỉ cấm hướng 3; đi thẳng, rẽ phải và quay đầu không bị cấm.",
+  "sai": "Cấm rẽ trái không kèm cấm quay đầu."
+ },
+ "513": {
+  "vi": "Biển chỉ cấm xe tải vượt, nên xe con và xe khách vượt đều đúng.",
+  "sai": "Xe khách không phải xe tải."
+ },
+ "514": {
+  "vi": "Biển tròn xanh chỉ cho đi thẳng và rẽ trái, tương ứng hướng 2 và 3.",
+  "sai": "Hướng 1 là rẽ phải, không được đi."
+ },
+ "515": {
+  "vi": "Một xe đầu kéo đang kéo thêm rơ moóc rồi kéo tiếp một xe tải phía sau: kéo nhiều hơn một xe là vi phạm.",
+  "sai": ""
+ },
+ "516": {
+  "vi": "Phía xe khách có biển tròn viền đỏ phải nhường; phía xe tải có biển xanh được ưu tiên qua cầu hẹp.",
+  "sai": ""
+ },
+ "517": {
+  "vi": "Hai xe đều đèn xanh; mô tô rẽ phải được đi trước xe con rẽ trái.",
+  "sai": "Xe rẽ trái phải nhường xe rẽ phải trong hình."
+ },
+ "518": {
+  "vi": "Xe đầu kéo đang kéo sơ mi rơ moóc lại kéo thêm một xe tải, không đúng quy định.",
+  "sai": ""
+ },
+ "519": {
+  "vi": "Biển cấm ô tô chặn hướng 2; biển rẽ phải có biển phụ xe tải chỉ áp cho xe tải, nên xe con đi 1, 3, 4.",
+  "sai": "Đừng áp biển bắt buộc rẽ phải cho xe con."
+ },
+ "520": {
+  "vi": "Không biển, xét bên phải: mô tô và xe đạp trống bên phải đi trước, rồi xe con A, cuối cùng xe con B rẽ trái.",
+  "sai": ""
+ },
+ "521": {
+  "vi": "Biển bắt buộc rẽ phải kèm biển phụ xe tải nên xe tải chỉ được đi hướng 1.",
+  "sai": ""
+ },
+ "522": {
+  "vi": "Biển cấm xe tải có biển phụ mũi tên sang phải nên chỉ cấm hướng 1; còn lại hướng 2 và 3.",
+  "sai": "Biển phụ cho biết hướng bị cấm."
+ },
+ "523": {
+  "vi": "Biển cấm ô tô đặt trên dải phân cách phía trước; hướng 2, 3, 4 đều đi qua chỗ cấm, chỉ hướng 1 và 5 rẽ trước biển.",
+  "sai": ""
+ },
+ "524": {
+  "vi": "Biển cấm xe tải đặt ở đầu đường hướng 2, nên xe tải đi được mọi hướng còn lại.",
+  "sai": ""
+ },
+ "525": {
+  "vi": "Mô tô đi trên đường ưu tiên theo biển phụ, xe con ở đường phải nhường, nên mô tô đi trước.",
+  "sai": ""
+ },
+ "526": {
+  "vi": "Biển tròn xanh chỉ cho đi thẳng, xe con lại quay đầu qua giao lộ nên vi phạm.",
+  "sai": ""
+ },
+ "527": {
+  "vi": "Đường đi của xe con vượt qua vạch vàng liền sang phần đường ngược chiều khi qua đảo cọc tiêu.",
+  "sai": "Mô tô đi đúng phía bên phải."
+ },
+ "528": {
+  "vi": "Cảnh sát giơ gậy thẳng đứng: mọi hướng phải dừng, chỉ xe đã vào trong ngã tư được đi tiếp.",
+  "sai": ""
+ },
+ "529": {
+  "vi": "Cảnh sát dang ngang tay: mô tô và xe tải ở hai bên tay được đi; xe con ở phía trước hoặc sau lưng phải dừng.",
+  "sai": ""
+ },
+ "530": {
+  "vi": "Xe tải đang rẽ trái nên xe con đi thẳng được vượt ở phía bên phải.",
+  "sai": "Vượt bên phải chỉ đúng khi xe trước rẽ trái như hình."
+ },
+ "531": {
+  "vi": "Phía xe con là vạch đứt nên được lấn sang để vượt; phía xe tải là vạch liền nên xe tải vượt sai.",
+  "sai": "Với vạch kép một liền một đứt, xét vạch gần phía mình."
+ },
+ "532": {
+  "vi": "Xe tải quay đầu dù có biển cấm quay đầu; xe chữa cháy đang làm nhiệm vụ là xe ưu tiên nên không vi phạm.",
+  "sai": "Biển cấm đi ngược chiều không áp dụng cho xe chữa cháy đang làm nhiệm vụ."
+ },
+ "533": {
+  "vi": "Xe tải và xe khách ở đường ưu tiên; xe tải có bên phải trống nên đi trước, xe khách tiếp theo, xe con đi sau.",
+  "sai": ""
+ },
+ "534": {
+  "vi": "Xe khách và xe tải ở đường ưu tiên, hướng đi không cắt nhau nên đi cùng; xe con đường không ưu tiên đi sau.",
+  "sai": ""
+ },
+ "535": {
+  "vi": "Hướng 4 có biển cấm đi ngược chiều, ba hướng còn lại không bị cấm.",
+  "sai": ""
+ },
+ "536": {
+  "vi": "Xe công an làm nhiệm vụ đi trước. Ở đường ưu tiên, xe con đi thẳng trước xe tải rẽ trái; xe khách phải nhường đi cuối.",
+  "sai": ""
+ },
+ "537": {
+  "vi": "Chỉ biển cấm rẽ trái chặn hướng 2; biển cấm máy kéo không áp dụng cho ô tô tải.",
+  "sai": "Cấm rẽ trái không cấm quay đầu."
+ },
+ "538": {
+  "vi": "Xe đang đi đều theo đúng đèn mũi tên xanh của làn mình, còn xe ở làn đèn đỏ đang dừng chờ.",
+  "sai": ""
+ },
+ "539": {
+  "vi": "Biển cấm mô tô chặn hướng 2; biển cấm ô tô ở hướng 3 không áp dụng cho mô tô.",
+  "sai": ""
+ },
+ "540": {
+  "vi": "Xe quân sự làm nhiệm vụ đi trước xe công an; xe con và mô tô thuộc đường phải nhường nên đi sau.",
+  "sai": ""
+ },
+ "541": {
+  "vi": "Biển báo dốc cho thấy B đang lên dốc còn A đang xuống; xe xuống dốc phải nhường xe lên dốc.",
+  "sai": ""
+ },
+ "542": {
+  "vi": "Xe con quay đầu ngay trên phần vạch người đi bộ ở phía bên kia giao lộ nên vi phạm.",
+  "sai": "Đèn xanh không cho phép quay đầu trên vạch đi bộ."
+ },
+ "543": {
+  "vi": "Biển trên làn: hai làn trái cho ô tô, hai làn phải cho mô tô. Xe con E và mô tô C đi sai làn.",
+  "sai": ""
+ },
+ "544": {
+  "vi": "Xe con đã vào giao lộ và đang rẽ trái nên phải để xe đó đi trước.",
+  "sai": "Biển ưu tiên không cho phép ép xe đã vào giao lộ."
+ },
+ "545": {
+  "vi": "Biển cấm rẽ phải chặn hướng 4, biển cấm đi ngược chiều chặn hướng 3; còn hướng 1 và 2.",
+  "sai": ""
+ },
+ "546": {
+  "vi": "Xe B đang chuyển sang làn mà xe A đang đi nên xe B phải nhường.",
+  "sai": ""
+ },
+ "547": {
+  "vi": "Xe buýt đi thẳng chiều ngược lại và xe tải đã ở trong giao lộ; bạn rẽ trái phải nhường cả hai.",
+  "sai": "Đèn xanh không cho quyền rẽ trái cắt mặt."
+ },
+ "548": {
+  "vi": "Biển trên từng làn quy định loại xe: xe con E và mô tô D đang đi ở làn không dành cho loại xe mình.",
+  "sai": ""
+ },
+ "549": {
+  "vi": "Phía bạn có biển tam giác ngược nên phải nhường; xe tải đi trước.",
+  "sai": ""
+ },
+ "550": {
+  "vi": "Biển cấm rẽ trái không cấm quay đầu; hướng A quay bên trong giao lộ, qua khỏi vạch đi bộ.",
+  "sai": ""
+ },
+ "551": {
+  "vi": "Bạn ở đường ưu tiên; xe con rẽ phải không vướng bạn nên đi cùng. Xe tải rẽ trái từ đường không ưu tiên đi sau.",
+  "sai": ""
+ },
+ "552": {
+  "vi": "Muốn vượt phải báo hiệu bằng đèn hoặc còi, chờ đủ điều kiện an toàn rồi mới tăng tốc vượt.",
+  "sai": "Không tăng tốc hay đánh lái ngay khi chưa báo hiệu."
+ },
+ "553": {
+  "vi": "Mỗi làn có đèn riêng: làn xe con và xe tải đang đỏ nên phải dừng, làn xe khách đang xanh.",
+  "sai": ""
+ },
+ "554": {
+  "vi": "Xe A, C, E, G đi trọn trong làn đúng loại; xe B đè vạch đôi giữa đường, xe tải D đi vào làn xe buýt.",
+  "sai": ""
+ },
+ "555": {
+  "vi": "Xe tải đang đi thẳng ngay tại giao lộ; không được vượt ở nơi đường giao nhau.",
+  "sai": ""
+ },
+ "556": {
+  "vi": "Mô tô đang ở ngay chỗ giao nhau, có biển nhường đường phía trước, nên không được vượt.",
+  "sai": ""
+ },
+ "557": {
+  "vi": "Biển một gạch chéo chỉ cấm đỗ nên dừng được ở B và C bên phải; A nằm bên trái, ngược chiều.",
+  "sai": "Cấm đỗ khác với cấm dừng và đỗ."
+ },
+ "558": {
+  "vi": "Biển dấu chéo đỏ cấm dừng và đỗ, biển phụ cho thấy áp dụng cả trước và sau biển: không dừng được ở A hay B.",
+  "sai": ""
+ },
+ "559": {
+  "vi": "Biển chỉ cho đi thẳng, nhưng xe con bật xi nhan trái, mô tô bật xi nhan phải: cả hai định rẽ sai.",
+  "sai": ""
+ },
+ "560": {
+  "vi": "Đèn làn xe tải đỏ (rẽ trái) mà xe tải vẫn rẽ trái nên vi phạm; xe con rẽ phải đúng đèn xanh.",
+  "sai": ""
+ },
+ "561": {
+  "vi": "Xe khách đi thẳng trong khi làn mình chỉ xanh rẽ trái; xe tải đi khi đèn làn đỏ. Cả hai vi phạm.",
+  "sai": "Xe con rẽ phải đúng đèn làn."
+ },
+ "562": {
+  "vi": "Đèn đi thẳng ở làn giữa đang đỏ: xe tải, xe khách và mô tô đều đi sai tín hiệu; chỉ xe con rẽ phải đúng.",
+  "sai": ""
+ },
+ "563": {
+  "vi": "Xe khách và xe tải đi sai mũi tên được phép của làn mình: xe khách đi thẳng, xe tải rẽ trái.",
+  "sai": ""
+ },
+ "564": {
+  "vi": "Được vượt xe hỏng nhưng phải quan sát trước sau, đủ an toàn, báo hiệu bằng đèn hoặc còi rồi mới vượt.",
+  "sai": "Không đánh lái sang trái ngay khi chưa quan sát, báo hiệu."
+ },
+ "565": {
+  "vi": "So với đèn mũi tên từng làn, xe khách và mô tô đi đúng hướng được bật xanh; xe tải và xe con đi vào hướng đang đỏ.",
+  "sai": ""
+ },
+ "566": {
+  "vi": "Xe B đè lên vạch đôi giữa đường, xe tải D đi trong làn dành cho xe buýt.",
+  "sai": "Xe buýt G đi trong làn xe buýt là đúng."
+ },
+ "567": {
+  "vi": "Biển phụ cho thấy đường ưu tiên có phía mô tô nên mô tô đi trước; xe con ở bên phải bạn đi tiếp, bạn đi cuối.",
+  "sai": ""
+ },
+ "568": {
+  "vi": "Không có biển: xe con ở bên phải bạn đi trước; bạn đi thẳng được đi trước mô tô đối diện rẽ trái.",
+  "sai": ""
+ },
+ "570": {
+  "vi": "Bạn đang ở làn có mũi tên đi thẳng và rẽ trái, đèn xanh, nên đi theo hai hướng đó.",
+  "sai": "Mũi tên xanh sang phải dành cho làn rẽ phải."
+ },
+ "571": {
+  "vi": "Làn của bạn chỉ đi thẳng và rẽ trái, đang đèn đỏ; phải dừng trước vạch và chờ đèn xanh.",
+  "sai": "Mũi tên xanh phụ chỉ cho rẽ phải."
+ },
+ "572": {
+  "vi": "Xe tải đang đi tới và xe đạp đi thẳng bên phải; bạn giảm tốc, rẽ phải sau cả hai.",
+  "sai": "Không cố rẽ cắt đầu xe đạp."
+ },
+ "573": {
+  "vi": "Người đi bộ đang qua đường và xe con xanh ở trước; giảm tốc, nhường người đi bộ rồi rẽ phải sau xe đó.",
+  "sai": ""
+ },
+ "574": {
+  "vi": "Phía bạn có biển STOP nên phải dừng và nhường cả xe đạp lẫn xe khách.",
+  "sai": ""
+ },
+ "575": {
+  "vi": "Bạn ở đường ưu tiên, xe tải ở đường nhánh có biển tam giác ngược nên xe tải phải nhường.",
+  "sai": ""
+ },
+ "576": {
+  "vi": "Chướng ngại là xe tải nhỏ đỗ bên phần đường của bạn nên bạn phải nhường xe ngược chiều.",
+  "sai": ""
+ },
+ "577": {
+  "vi": "Đoàn xe đạp chiếm làn phải và phía đối diện có xe đang tới, không đủ điều kiện để vượt.",
+  "sai": "Không lấn sang làn trái để vượt."
+ },
+ "578": {
+  "vi": "Không có xe xin vượt thì chuyển trái tránh xe đang lùi; có xe xin vượt thì giảm tốc, giữ làn, dừng khi cần.",
+  "sai": "Không tăng tốc vượt xe con."
+ },
+ "579": {
+  "vi": "Xe đang lùi ra khỏi chỗ đỗ: giảm tốc, dừng lại nhường cho an toàn.",
+  "sai": "Bấm còi không cho bạn quyền đi tiếp."
+ },
+ "580": {
+  "vi": "Xe đối diện đang vượt trên làn bạn nên phải phanh giảm tốc và nép sát lề phải để tránh đâm đối đầu.",
+  "sai": "Không né sang lề trái."
+ },
+ "581": {
+  "vi": "Xe tải đã xin chuyển làn nên phanh giảm tốc, chờ xe đó chuyển xong.",
+  "sai": "Không vượt khi xe phía trước đang xin chuyển làn."
+ },
+ "582": {
+  "vi": "Biển tam giác ngược yêu cầu nhường đường; giao lộ không có xe đang tới nên giảm tốc và đi thẳng qua.",
+  "sai": "Không bắt buộc dừng hẳn như biển STOP."
+ },
+ "583": {
+  "vi": "Không có biển: xe đạp trống bên phải đi trước, mô tô đi tiếp, bạn rẽ trái đi cuối.",
+  "sai": ""
+ },
+ "584": {
+  "vi": "Biển phụ cho thấy đường ưu tiên từ phía bạn rẽ sang trái nên bạn đi trước; xe con rồi xe tải theo sau.",
+  "sai": ""
+ },
+ "585": {
+  "vi": "Phía bạn có biển tam giác ngược, biển phụ cho thấy xe con đi trên đường ưu tiên: bạn phải nhường.",
+  "sai": ""
+ },
+ "586": {
+  "vi": "Biển tròn viền đỏ có mũi tên phía bạn màu đỏ: phải nhường xe ngược chiều qua gầm cầu hẹp.",
+  "sai": ""
+ },
+ "587": {
+  "vi": "Biển xanh báo vạch người đi bộ sang đường và có người chờ bên đường: giảm tốc, nhường họ rồi mới đi.",
+  "sai": "Không tăng tốc qua trước người đi bộ."
+ },
+ "588": {
+  "vi": "Bạn ở đường ưu tiên, xe con đến từ đường nhánh bên phải nên bạn rẽ trái được đi trước.",
+  "sai": ""
+ },
+ "589": {
+  "vi": "Không có biển: xe tải trống bên phải đi trước, xe con đi tiếp, bạn rẽ trái đi cuối.",
+  "sai": ""
+ },
+ "590": {
+  "vi": "Đường cong khuất tầm nhìn, có vạch giữa: giảm tốc và đi sát bên phải.",
+  "sai": "Không lấn sang phần đường bên trái."
+ },
+ "591": {
+  "vi": "Cả hai cùng đèn xanh; xe tải đi thẳng được đi trước, bạn rẽ trái phải nhường.",
+  "sai": ""
+ },
+ "592": {
+  "vi": "Đèn đỏ đang bật: xe con dừng sau vạch dừng, còn mô tô đã vượt vạch, đứng sát đường ray.",
+  "sai": ""
+ },
+ "593": {
+  "vi": "Không có biển: bạn trống bên phải đi trước, xe tải đi tiếp, xe đạp đi cuối.",
+  "sai": ""
+ },
+ "594": {
+  "vi": "Hướng 1 đi vào giao lộ rồi mới rẽ trái; hướng 2 cắt sang trái quá sớm, lấn phần đường ngược chiều.",
+  "sai": ""
+ },
+ "595": {
+  "vi": "Xe ngược chiều đang chiếu đèn pha và phía trước có xe cùng chiều: giữ đèn chiếu gần, giảm tốc, đi sau.",
+  "sai": "Không bật đèn pha đáp trả, không cố vượt."
+ },
+ "596": {
+  "vi": "Đèn đỏ đang bật và rào chắn đang chuyển động: phải dừng trước rào chắn, cách một khoảng an toàn.",
+  "sai": "Không thấy tàu vẫn không được cố vượt."
+ },
+ "597": {
+  "vi": "Xe đỏ đi chéo thẳng từ đường nhập vào làn phía trong, cắt ngang đường xe đang chạy trên đường chính.",
+  "sai": "Nhập làn phải theo làn ngoài cùng và nhường xe đang chạy."
+ },
+ "598": {
+  "vi": "Xe con xanh đang vượt xe tải nên xe đỏ phía sau không được vượt cùng lúc.",
+  "sai": ""
+ },
+ "599": {
+  "vi": "Xe vàng bật tín hiệu, vượt bên trái xe đỏ khi đoạn đường ngược chiều trống.",
+  "sai": ""
+ },
+ "600": {
+  "vi": "Xe container đang rẽ phải và chiếm phần đường phía bên phải: xe phía sau giảm tốc, chờ xe đó rẽ xong.",
+  "sai": "Không vượt bên phải xe đang rẽ phải."
+ }
+}
