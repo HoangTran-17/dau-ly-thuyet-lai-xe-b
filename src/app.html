@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#0b63c5"><title>Học lái xe B</title>
+<meta name="theme-color" content="#0b63c5"><title>Cầm Lái</title>
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icons/icon-192.png">
 <style>
@@ -25,7 +25,7 @@ button,select,input,textarea{font:inherit;color:inherit}button{min-height:44px;p
 .ok-t{color:var(--ok)}.bad-t{color:var(--bad)}.m{color:var(--muted);font-size:14px}.chip{display:inline-block;margin:2px 3px 2px 0;padding:0 8px;border:1px solid var(--line);border-radius:8px;min-height:32px;font-size:13px}
 textarea{width:100%;height:90px;border-radius:10px;border:1px solid var(--line);background:var(--card);padding:8px}input[type=date]{min-height:40px;border-radius:8px;border:1px solid var(--line);background:var(--card);padding:4px 8px}
 </style></head><body><div class="wrap">
-<header><button id="back" style="display:none">←</button><h1 id="title">Học lái xe B</h1></header>
+<header><button id="back" style="display:none">←</button><h1 id="title">Cầm Lái</h1></header>
 <main id="app"></main></div>
 <script>
 const DATA=/*__DATA__*/[];const IMG=/*__IMG__*/{};const MEO=/*__MEO__*/[];const GT=/*__GT__*/{};
@@ -73,7 +73,7 @@ function img(q){return q.img.length?'<div class="imgs">'+q.img.map(k=>IMG[k]?'<i
 function qcard(q,extra){return '<div class="row"><span class="pill">Câu '+q.n+'</span><span class="pill">Chương '+q.ch+'</span>'+(q.liet?'<span class="pill l">ĐIỂM LIỆT</span>':'')+(extra||'')+'</div><div class="q">'+esc(q.de)+'</div>'+img(q)}
 
 function home(){
-  clearTimer();nav('Học lái xe B');
+  clearTimer();nav("Cầm Lái");
   const d=dailyQueue(),days=dnum(S.examDate)-dnum(today());
   const tn=S.days[today()]||{a:0,c:0};
   const last=[];for(let i=6;i>=0;i--){const x=new Date();x.setDate(x.getDate()-i);last.push([x.getDate()+'/'+(x.getMonth()+1),(S.days[dstr(x)]||{a:0}).a])}
