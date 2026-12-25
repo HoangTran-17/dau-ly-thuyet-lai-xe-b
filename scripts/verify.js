@@ -2,9 +2,9 @@
 const fs=require('fs'),p=__dirname+'/../';
 const html=fs.readFileSync(p+'index.html','utf8');
 const grab=(name)=>{const i=html.indexOf('const '+name+'=');const j=html.indexOf('\n',i);return JSON.parse(html.slice(i+('const '+name+'=').length,j).replace(/;const (IMG|MEO)=.*$/,'').replace(/;$/,''));};
-// DATA, IMG, MEO share one line: split them
+// DATA, IMG, MEO, GT share one line: split them
 const line=html.slice(html.indexOf('const DATA='),html.indexOf('\n',html.indexOf('const DATA=')));
-const m=line.match(/^const DATA=(.*?);const IMG=(.*?);const MEO=(.*);$/);
+const m=line.match(/^const DATA=(.*?);const IMG=(.*?);const MEO=(.*?);const GT=.*;$/);
 const D=JSON.parse(m[1].replace(/<\\\//g,'</')),IMG=JSON.parse(m[2]),MEO=JSON.parse(m[3]);
 const src=JSON.parse(fs.readFileSync(p+'data/cau_hoi.json','utf8'));
 const tipRe=require('./tips_re.js');
