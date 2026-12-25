@@ -157,7 +157,7 @@
  },
  "42": {
   "vi": "Trẻ nhỏ không được ngồi cùng hàng với người lái, trừ xe một hàng ghế, và phải dùng thiết bị an toàn.",
-  "sai": "Ý cho trẻ ngồi cạnh người lái là ngược hẳn quy định."
+  "sai": "Ý cho trẻ ngồi cạnh người lái là ngược hẳn quy định. Từ 1/7/2026 luật miễn thiết bị an toàn cho ô tô kinh doanh vận tải hành khách; xe gia đình vẫn phải dùng."
  },
  "43": {
   "vi": "Xe đi chậm nép bên phải để làn trái cho xe nhanh vượt.",
@@ -740,8 +740,8 @@
   "sai": "Chỉ gọi là thiếu văn hóa thì bỏ mất phần vi phạm pháp luật."
  },
  "188": {
-  "vi": "Máu phun thành tia theo nhịp mạch là đứt động mạch, ép tại chỗ khó cầm, phải chặn động mạch phía trên vết thương.",
-  "sai": "Cầm máu trực tiếp hợp với vết chảy máu nhẹ hơn."
+  "vi": "Đáp án thi: máu phun thành tia theo nhịp mạch là đứt động mạch, chọn ý chặn động mạch. Ngoài đời: gọi cấp cứu và ép thật mạnh ngay lên vết thương trước, đừng chờ tìm động mạch. Ép không cầm được ở tay, chân thì mới garo phía trên vết thương khoảng 5 cm và ghi giờ garo.",
+  "sai": "Bộ đề coi cầm máu trực tiếp là sai ở câu này. Hướng dẫn sơ cứu hiện nay thì khác: ép trực tiếp luôn là việc đầu tiên."
  },
  "189": {
   "vi": "Văn hóa giao thông là hiểu và chấp hành luật, có trách nhiệm cộng đồng, biết nhường nhịn.",
@@ -772,7 +772,7 @@
   "sai": "Chụp ảnh rồi bỏ đi là bỏ mặc nạn nhân."
  },
  "196": {
-  "vi": "Trước khi hô hấp nhân tạo phải đặt nằm ngửa và thông đường thở, nếu không hơi không vào được phổi.",
+  "vi": "Trước khi hô hấp nhân tạo phải đặt nằm ngửa và thông đường thở, nếu không hơi không vào được phổi. Ngoài đời: người lớn không còn thở thì gọi cấp cứu và ép tim ngay, 100–120 lần một phút. Chưa được học thổi ngạt thì cứ ép tim liên tục.",
   "sai": "Ý chỉ có hô hấp nhân tạo thiếu bước thông đường thở."
  },
  "197": {
@@ -808,7 +808,7 @@
   "sai": "Gọi người, gọi lực lượng cứu hộ là việc sau khi xe đã ở chỗ an toàn."
  },
  "205": {
-  "vi": "Bỏng cần gọi cấp cứu, tách nguồn gây bỏng, làm mát bằng nước không quá lạnh, bù nước, giữ ấm.",
+  "vi": "Bỏng cần gọi cấp cứu, tách nguồn gây bỏng, làm mát bằng nước không quá lạnh, bù nước, giữ ấm. Ngoài đời: xả nước mát chảy nhẹ đủ 20 phút, không bôi kem, dầu hay bơ.",
   "sai": ""
  },
  "206": {
@@ -884,7 +884,7 @@
   "sai": "Cắt côn hay lên số cao làm mất lực hãm của động cơ."
  },
  "224": {
-  "vi": "Qua ngập: ước lượng độ sâu trước, số thấp, giữ đều ga và vững lái.",
+  "vi": "Qua ngập: ước lượng độ sâu trước, số thấp, giữ đều ga và vững lái. Ngoài đời: không đoán được độ sâu thì quay đầu. Xe chết máy giữa chỗ ngập thì đừng đề lại, nước có thể vào động cơ.",
   "sai": "Tăng giảm ga liên tục hay đạp côn dễ làm nước lọt vào ống xả, chết máy."
  },
  "225": {
