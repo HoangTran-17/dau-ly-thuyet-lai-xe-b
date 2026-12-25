@@ -76,7 +76,13 @@ function gradeExam(ids, questions, answers, record) {
   return { score, criticalWrong, wrong, pass: score >= 27 && !criticalWrong };
 }
 
+// Nothing answered or tested yet: an import cannot destroy anything, so it needs no confirmation.
+function hasProgress(state) {
+  return ['box', 'due', 'days', 'liet', 'exams', 'nd'].some(k => Object.keys(state[k] || {}).length > 0);
+}
+
 module.exports = {
+  hasProgress,
   dayNumber, shuffle, recordAnswer, studyPlan, recordCriticalAnswer,
   masteredCritical, makeExam, gradeExam,
 };

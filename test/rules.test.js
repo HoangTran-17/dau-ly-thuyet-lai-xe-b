@@ -3,7 +3,7 @@ const { test } = require('node:test');
 const questions = require('../data/cau_hoi.json');
 const {
   dayNumber, recordAnswer, studyPlan, recordCriticalAnswer,
-  masteredCritical, makeExam, gradeExam,
+  masteredCritical, makeExam, gradeExam, hasProgress,
 } = require('../src/rules.js');
 
 const ids = questions.map(q => q.n);
@@ -115,3 +115,11 @@ for (const { title, errors, criticalAnswer, score, pass } of [
     assert.deepEqual(recorded, exam.map(id => [id, !wrongIds.includes(id)]));
   });
 }
+
+test('import asks only when there is progress to lose', () => {
+  const empty = { box: {}, due: {}, days: {}, liet: {}, exams: [], nd: {}, examDate: '2027-03-01' };
+  assert.equal(hasProgress(empty), false);
+  for (const one of [{ box: { 1: 1 } }, { days: { '2027-01-01': { a: 1 } } }, { liet: { 19: 1 } }, { exams: [{}] }, { nd: { 1: 1 } }]) {
+    assert.equal(hasProgress({ ...empty, ...one }), true);
+  }
+});

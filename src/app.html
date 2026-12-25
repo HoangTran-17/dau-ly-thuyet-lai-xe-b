@@ -29,7 +29,7 @@ textarea{width:100%;height:90px;border-radius:10px;border:1px solid var(--line);
 <main id="app"></main></div>
 <script>
 const DATA=/*__DATA__*/[];const IMG=/*__IMG__*/{};const MEO=/*__MEO__*/[];const GT=/*__GT__*/{};
-const { dayNumber: dnum, shuffle, recordAnswer, studyPlan, recordCriticalAnswer, masteredCritical, makeExam, gradeExam } = /*__RULES__*/null;
+const { dayNumber: dnum, shuffle, recordAnswer, studyPlan, recordCriticalAnswer, masteredCritical, makeExam, gradeExam, hasProgress } = /*__RULES__*/null;
 const CHN={I:'Quy tắc giao thông',II:'Văn hóa, đạo đức',III:'Kỹ thuật lái xe',IV:'Cấu tạo, sửa chữa',V:'Biển báo',VI:'Sa hình'};
 const by={};DATA.forEach(q=>by[q.n]=q);const ALL=DATA.map(q=>q.n);const LIET=DATA.filter(q=>q.liet).map(q=>q.n);
 const inCh=c=>DATA.filter(q=>q.ch===c).map(q=>q.n);
@@ -171,9 +171,9 @@ function dataScreen(){
   const js=()=>JSON.stringify({app:'gplx2',v:1,at:new Date().toISOString(),state:S});
   document.getElementById('tx').value=js();
   document.getElementById('ex').onclick=()=>{try{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([js()],{type:'application/json'}));a.download='tien-do-gplx-'+today()+'.json';a.click()}catch(e){alert('Không tải được, hãy chép văn bản bên dưới.')}};
-  const imp=t=>{try{const o=JSON.parse(t);if(!o.state||typeof o.state.box!=='object')throw 0;S=Object.assign({box:{},due:{},days:{},liet:{},exams:[],examDate:S.examDate,goalDate:S.goalDate,nd:{}},o.state);save();alert('Đã nhập.');home()}catch(e){alert('File/nội dung không đúng định dạng.')}};
+  const imp=t=>{try{const o=JSON.parse(t);if(!o.state||!o.state.box||typeof o.state.box!=='object')throw 0;if(hasProgress(S)&&!confirm('Nhập sẽ ghi đè tiến độ đang có trên máy này. Tiếp tục?'))return;S=Object.assign({box:{},due:{},days:{},liet:{},exams:[],examDate:S.examDate,goalDate:S.goalDate,nd:{}},o.state);save();alert('Đã nhập.');home()}catch(e){alert('File/nội dung không đúng định dạng.')}};
   document.getElementById('im').onclick=()=>imp(document.getElementById('ti').value);
-  document.getElementById('fl').onchange=e=>{const f=e.target.files[0];if(f){const r=new FileReader();r.onload=()=>imp(r.result);r.readAsText(f)}};
+  document.getElementById('fl').onchange=e=>{const f=e.target.files[0];if(f){const r=new FileReader();r.onload=()=>imp(r.result);r.readAsText(f)}e.target.value=''};
 }
 home();
 if(window.isSecureContext&&/^https?:$/.test(location.protocol)&&'serviceWorker' in navigator){
